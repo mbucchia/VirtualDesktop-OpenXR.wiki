@@ -44,7 +44,7 @@ This list is provisional and based on reports from users. More applications may 
 | Hubris | Yes| |
 | iRacing | Yes | |
 | Light Brigade | Not tested | |
-| Minecraft for Windows | Not tested | |
+| Minecraft for Windows | Broken | Starts in flat-screen |
 | Pavlov VR | Yes |
 | Phasmophobia | Broken | Hangs at loading screen |
 | Pistol Whip | Not tested | |
