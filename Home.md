@@ -32,12 +32,34 @@ This list is provisional and based on reports from users. More applications may 
 
 | Application | Supported? | Notes |
 | --- | --- | --- |
+| Bear Saber | Not tested | |
+| BeamNG.drive | Yes | |
+| Bonelab | Yes | |
+| Contractors | Yes [1] | |
+| Digital Combat Simulator | Yes [2] | |
+| Flight Simulator 2020 | Yes | |
+| Hubris | Not tested | |
+| iRacing | Yes | |
+| Minecraft for Windows | Not tested | |
+| Pavlov VR | Not tested |
+| Phasmophobia | Broken | Hangs at loading screen |
+| PLAY'A VR Video Player | Not tested | |
+| War Thunder | Yes | |
+| Whirligig | Not tested | |
+| X-Plane 12 | Yes [3] | |
+
+[1] Contractors can use OpenXR when using `-hmd=openxr` from the command-line.
+
+[2] DCS has support for OpenXR when using the multi-threaded version or by using `--force_OpenXR` from the command-line with the single-threaded version.
+
+[3] X-Plane 12 has support for OpenXR when using `--open_xr` from the command-line.
 
 Other OpenXR tools are supported as well. List of what is known to work or not work so far:
 
 | Application | Supported? | Notes |
 | --- | --- | --- |
 | OpenXR Toolkit | Yes | |
+| Quad-Views-Foveated | Not tested | |
 
 # Setup
 
@@ -53,8 +75,15 @@ You might need to install the latest [Visual C++ Redistributable](https://aka.ms
 
 Run the installer and follow the instructions to complete the installation.
 
-
 # Troubleshooting
+
+1) Make sure that VirtualDesktopXR is set as your OpenXR runtime.
+
+2) You can join the [OpenXR Toolkit Discord](https://discord.gg/WXFshwMnke) for support, specifically the `#oculus-technical` channel.
+
+**IF YOU DON'T INCLUDE YOUR LOG FILE AND A CLEAR EXPLANATION OF YOUR ISSUE, YOUR MESSAGE WILL BE IGNORED.**
+
+Log file can be found under the `%LocalAppData%\virtualdesktop-openxr` folder: you can copy this string into your File Explorer to be taken directly to the correct folder!
 
 # Removal
 
