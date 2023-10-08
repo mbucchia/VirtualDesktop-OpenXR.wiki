@@ -39,11 +39,11 @@ This list is provisional and based on reports from users. More applications may 
 | Digital Combat Simulator | Yes [2] | |
 | Everslaught | Not tested | |
 | Flight Simulator 2020 | Yes | |
-| Hubris | Not tested | |
+| Hubris | Yes| |
 | iRacing | Yes | |
 | Light Brigade | Not tested | |
 | Minecraft for Windows | Not tested | |
-| Pavlov VR | Not tested |
+| Pavlov VR | Yes |
 | Phasmophobia | Broken | Hangs at loading screen |
 | Pistol Whip | Not tested | |
 | PLAY'A VR Video Player | Not tested | |
