@@ -92,7 +92,7 @@ Download the [XR Runtime Picker](https://github.com/rpavlik/xr-picker/releases) 
 
 Find the "VirtualDesktop-OpenXR" runtime and click "Make active".
 
-  ![image](https://github.com/mbucchia/VirtualDesktop-OpenXR/assets/69611560/a1c7656b-e4c2-4fd6-8c77-a846be4a4388)
+  ![image](https://github.com/mbucchia/VirtualDesktop-OpenXR/assets/69611560/18798073-7aca-4148-9724-89f977a56c60)
 
 2) You can join the [OpenXR Toolkit Discord](https://discord.gg/WXFshwMnke) for support, specifically the `#oculus-technical` channel.
 
@@ -104,7 +104,7 @@ Log file can be found under the `%LocalAppData%\virtualdesktop-openxr` folder: y
 
 You can use 'Add or remove programs' (available from the Start Menu) and uninstall 'Virtual Desktop OpenXR' from there.
 
-  ![image](https://github.com/mbucchia/VirtualDesktop-OpenXR/assets/69611560/6de892dd-ee1f-4767-ab37-0cd51b6fe9b9)
+  ![image](https://github.com/mbucchia/VirtualDesktop-OpenXR/assets/69611560/58fb6944-156f-4a19-9f3e-1228beb4d834)
 
 ## Donate
 
