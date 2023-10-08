@@ -84,6 +84,8 @@ You might need to install the latest [Visual C++ Redistributable](https://aka.ms
 
 Run the installer and follow the instructions to complete the installation.
 
+**THIS IS NOT A REPLACEMENT FOR THE VIRTUAL DESKTOP STREAMER! YOU MUST STILL DOWNLOAD AND INSTALL THE STREAMER FROM THE [OFFICIAL VIRTUAL DESKTOP WEBSITE](https://www.vrdesktop.net/).**
+
 # Troubleshooting
 
 1) Make sure that VirtualDesktopXR is set as your OpenXR runtime.
