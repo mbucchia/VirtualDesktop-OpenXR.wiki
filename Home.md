@@ -38,8 +38,8 @@ This list is provisional and based on reports from users. More applications may 
 | Bear Saber | Not tested | |
 | BeamNG.drive | Yes | |
 | Bonelab | Yes | |
-| Contractors | Yes [1] | |
-| Digital Combat Simulator | Yes [2] | |
+| Contractors | Yes | Contractors can use OpenXR when using `-hmd=openxr` from the command-line |
+| Digital Combat Simulator | Yes | DCS has support for OpenXR when using the multi-threaded version or by using `--force_OpenXR` from the command-line with the single-threaded version |
 | Everslaught | Not tested | |
 | Flight Simulator 2020 | Yes | |
 | Ghosts of Tabor | Yes | Must use Oculus store edition |
@@ -55,13 +55,7 @@ This list is provisional and based on reports from users. More applications may 
 | Uberlaufer | Not tested | |
 | War Thunder | Yes | |
 | Whirligig | Not tested | |
-| X-Plane 12 | Yes [3] | |
-
-[1] Contractors can use OpenXR when using `-hmd=openxr` from the command-line.
-
-[2] DCS has support for OpenXR when using the multi-threaded version or by using `--force_OpenXR` from the command-line with the single-threaded version.
-
-[3] X-Plane 12 has support for OpenXR when using `--open_xr` from the command-line.
+| X-Plane 12 | Yes | X-Plane 12 has support for OpenXR when using `--open_xr` from the command-line |
 
 ---
 
