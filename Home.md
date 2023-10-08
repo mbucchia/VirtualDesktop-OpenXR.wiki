@@ -61,6 +61,8 @@ This list is provisional and based on reports from users. More applications may 
 
 [3] X-Plane 12 has support for OpenXR when using `--open_xr` from the command-line.
 
+---
+
 Other OpenXR tools are supported as well. List of what is known to work or not work so far:
 
 | Application | Supported? | Notes |
