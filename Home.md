@@ -1,5 +1,7 @@
 # Welcome to the VirtualDesktopXR wiki!
 
+# THIS PAGE / PROJECT ARE UNDER CONSTRUCTION - SOME LINKS WILL BE BROKEN
+
 This program is an implementation of the OpenXR standard for Virtual Desktop on Windows. It allows you to run OpenXR applications without SteamVR.
 
 DISCLAIMER: This runtime is not officially conformant per Khronos standards: it cannot be called "conformant" nor use the OpenXR trademark and logo. However, the runtime passes the majority of OpenXR conformance tests and the reason for not seeking official conformance is the required $30,000 adopter fee.
@@ -64,7 +66,7 @@ Other OpenXR tools are supported as well. List of what is known to work or not w
 | Application | Supported? | Notes |
 | --- | --- | --- |
 | OpenXR Toolkit | Yes | |
-| Quad-Views-Foveated | Not tested | |
+| Quad-Views-Foveated | Yes | |
 
 # Setup
 
