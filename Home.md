@@ -25,8 +25,9 @@ Before installing, check the compatibility tables below for both hardware and ap
 | Headset | Compatible? |
 | --- | --- |
 | Oculus Quest 2 | Yes |
-| Oculus Quest Pro | Not tested |
-| Pico Neo 4 | Not tested |
+| Oculus Quest 2 | Not tested |
+| Oculus Quest Pro | Yes |
+| Pico Neo 4 | Yes |
 
 ## Application compatibility
 
@@ -41,6 +42,7 @@ This list is provisional and based on reports from users. More applications may 
 | Digital Combat Simulator | Yes [2] | |
 | Everslaught | Not tested | |
 | Flight Simulator 2020 | Yes | |
+| Ghosts of Tabor | Yes | Must use Oculus store edition |
 | Hubris | Yes| |
 | iRacing | Yes | |
 | Light Brigade | Not tested | |
@@ -69,6 +71,7 @@ Other OpenXR tools are supported as well. List of what is known to work or not w
 | --- | --- | --- |
 | OpenXR Toolkit | Yes | |
 | Quad-Views-Foveated | Yes | |
+| OpenKneeboard | Yes | |
 
 # Setup
 
