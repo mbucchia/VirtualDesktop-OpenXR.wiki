@@ -84,6 +84,12 @@ Run the installer and follow the instructions to complete the installation.
 
 1) Make sure that VirtualDesktopXR is set as your OpenXR runtime.
 
+Download the [XR Runtime Picker](https://github.com/rpavlik/xr-picker/releases) ([direct download link](https://github.com/rpavlik/xr-picker/releases/download/2.2.0/xr-picker-2.2.0-windows-build.zip)).
+
+Find the "VirtualDesktop-OpenXR" runtime and click "Make active".
+
+  ![image](https://github.com/mbucchia/VirtualDesktop-OpenXR/assets/69611560/a1c7656b-e4c2-4fd6-8c77-a846be4a4388)
+
 2) You can join the [OpenXR Toolkit Discord](https://discord.gg/WXFshwMnke) for support, specifically the `#oculus-technical` channel.
 
 **IF YOU DON'T INCLUDE YOUR LOG FILE AND A CLEAR EXPLANATION OF YOUR ISSUE, YOUR MESSAGE WILL BE IGNORED.**
