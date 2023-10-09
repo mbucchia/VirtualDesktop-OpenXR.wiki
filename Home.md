@@ -35,7 +35,7 @@ This list is provisional and based on reports from users. More applications may 
 
 | Application | Supported? | Notes |
 | --- | --- | --- |
-| Bear Saber | Not tested | |
+| Bear Saber | Yes | |
 | BeamNG.drive | Yes | |
 | Bonelab | Yes | |
 | Contractors | Yes | Contractors can use OpenXR when using `-hmd=openxr` from the command-line |
@@ -47,6 +47,7 @@ This list is provisional and based on reports from users. More applications may 
 | iRacing | Yes | |
 | Light Brigade | Not tested | |
 | Minecraft for Windows | Broken | Starts in flat-screen |
+| Onward | Not tested | |
 | Pavlov VR | Yes |
 | Phasmophobia | Broken | Hangs at loading screen |
 | Pistol Whip | Yes | |
@@ -54,6 +55,7 @@ This list is provisional and based on reports from users. More applications may 
 | Praymod's UEVR injector | Yes | |
 | RuinsMagus | Not tested | |
 | Uberlaufer | Not tested | |
+| Vail | Yes | |
 | War Thunder | Yes | |
 | Whirligig | Not tested | |
 | X-Plane 12 | Yes | X-Plane 12 has support for OpenXR when using `--open_xr` from the command-line |
