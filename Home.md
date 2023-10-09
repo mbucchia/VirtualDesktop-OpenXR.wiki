@@ -49,7 +49,7 @@ This list is provisional and based on reports from users. More applications may 
 | Minecraft for Windows | Broken | Starts in flat-screen |
 | Pavlov VR | Yes |
 | Phasmophobia | Broken | Hangs at loading screen |
-| Pistol Whip | Not tested | |
+| Pistol Whip | Yes | |
 | PLAY'A VR Video Player | Not tested | |
 | Praymod's UEVR injector | Yes | |
 | RuinsMagus | Not tested | |
