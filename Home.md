@@ -51,6 +51,7 @@ This list is provisional and based on reports from users. More applications may 
 | Phasmophobia | Broken | Hangs at loading screen |
 | Pistol Whip | Not tested | |
 | PLAY'A VR Video Player | Not tested | |
+| Praymod's UEVR injector | Yes | |
 | RuinsMagus | Not tested | |
 | Uberlaufer | Not tested | |
 | War Thunder | Yes | |
