@@ -37,7 +37,9 @@ This list is provisional and based on reports from users. More applications may 
 | --- | --- | --- |
 | Bear Saber | Yes | |
 | BeamNG.drive | Yes | |
+| Blender | Not tested | |
 | Bonelab | Yes | |
+| Brink Traveler | Not tested | |
 | Contractors | Yes | Contractors can use OpenXR when using `-hmd=openxr` from the command-line |
 | Digital Combat Simulator | Yes | DCS has support for OpenXR when using the multi-threaded version or by using `--force_OpenXR` from the command-line with the single-threaded version |
 | Everslaught | Not tested | |
@@ -48,12 +50,14 @@ This list is provisional and based on reports from users. More applications may 
 | Light Brigade | Not tested | |
 | Minecraft for Windows | Broken | Starts in flat-screen |
 | Onward | Not tested | |
+| OpenBrush | Not tested | |
 | Pavlov VR | Yes |
 | Phasmophobia | Broken | Hangs at loading screen |
 | Pistol Whip | Yes | |
 | PLAY'A VR Video Player | Not tested | |
 | Praymod's UEVR injector | Yes | |
 | RuinsMagus | Not tested | |
+| theBlu | Not tested | |
 | Uberlaufer | Not tested | |
 | Vail | Yes | |
 | War Thunder | Yes | |
