@@ -50,7 +50,7 @@ This list is provisional and based on reports from users. More applications may 
 | iRacing | Yes | |
 | Light Brigade | Not tested | |
 | Minecraft for Windows | Broken | Starts in flat-screen |
-| Onward | Yes | Must use Oculus store edition<br>Audio may not he routed properly if you have multiple audio outputs on Windows |
+| Onward | Yes | Must use Oculus store edition<br>Audio may not be routed properly if you have multiple audio outputs on Windows |
 | OpenBrush | Yes | |
 | Pavlov VR | Yes |
 | Phasmophobia | Broken | Hangs at loading screen |
