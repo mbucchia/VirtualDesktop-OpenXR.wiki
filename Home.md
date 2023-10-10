@@ -50,14 +50,14 @@ This list is provisional and based on reports from users. More applications may 
 | Light Brigade | Not tested | |
 | Minecraft for Windows | Broken | Starts in flat-screen |
 | Onward | Not tested | |
-| OpenBrush | Not tested | |
+| OpenBrush | Yes | |
 | Pavlov VR | Yes |
 | Phasmophobia | Broken | Hangs at loading screen |
 | Pistol Whip | Yes | |
-| PLAY'A VR Video Player | Not tested | |
+| PLAY'A VR Video Player | Yes | |
 | Praymod's UEVR injector | Yes | |
 | RuinsMagus | Not tested | |
-| theBlu | Not tested | |
+| theBlu | Yes | |
 | Uberlaufer | Not tested | |
 | Vail | Yes | |
 | War Thunder | Yes | |
