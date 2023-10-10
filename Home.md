@@ -37,12 +37,13 @@ This list is provisional and based on reports from users. More applications may 
 | --- | --- | --- |
 | Bear Saber | Yes | |
 | BeamNG.drive | Yes | |
-| Blender | Not tested | |
+| Blender | Yes | |
 | Bonelab | Yes | |
 | Brink Traveler | Not tested | |
 | Contractors | Yes | Contractors can use OpenXR when using `-hmd=openxr` from the command-line |
 | Digital Combat Simulator | Yes | DCS has support for OpenXR when using the multi-threaded version or by using `--force_OpenXR` from the command-line with the single-threaded version |
 | Everslaught | Not tested | |
+| Enscape 3D | Yes | |
 | Flight Simulator 2020 | Yes | |
 | Ghosts of Tabor | Yes | Must use Oculus store edition |
 | Hubris | Yes| |
