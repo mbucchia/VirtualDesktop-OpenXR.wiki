@@ -9,7 +9,7 @@ The following features/extensions are supported:
 | --- | --- | --- |
 | Projection layers | - | - |
 | Quad layers | - | [1] |
-| Cylinder layers | - | [1] |
+| Cylinder layers | `XR_KHR_composition_layer_cylinder` | [1] |
 | Depth submission | `XR_KHR_composition_layer_depth` | - |
 | Direct3D 11 | `XR_KHR_D3D11_enable` | - |
 | Direct3D 12 | `XR_KHR_D3D12_enable` | - |
