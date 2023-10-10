@@ -1,0 +1,32 @@
+VirtualDesktopXR can be used to develop OpenXR applications without going through SteamVR.
+
+**VirtualDesktopXR is not an officially conformant runtime.** It cannot be called "conformant" nor use the OpenXR trademark and logo.
+It does pass the majority of Khronos OpenXR [Conformance Test Suite](https://github.com/KhronosGroup/OpenXR-CTS). While the developers of VirtualDesktopXR wish to claim official conformance, the Khronos group requires an adopter fee of $30,000 for the conformance submission, which is not affordable for the development team.
+
+The following features/extensions are supported:
+
+| Feature | Extension(s) | Notes/Limitations |
+| --- | --- | --- |
+| Projection layers | - | - |
+| Quad layers | - | [1] |
+| Cylinder layers | - | [1] |
+| Depth submission | `XR_KHR_composition_layer_depth` | - |
+| Direct3D 11 | `XR_KHR_D3D11_enable` | - |
+| Direct3D 12 | `XR_KHR_D3D12_enable` | - |
+| Vulkan | `XR_KHR_vulkan_enable`, `XR_KHR_vulkan_enable2` | [2] |
+| OpenGL | `XR_KHR_opengl_enable` | - |
+| Hidden area mesh | `XR_KHR_visibility_mask` | - |
+| Stage reference space | - | - |
+| Motion controllers | - | [3] |
+| Quest Pro eye tracking | `XR_EXT_eye_gaze_interaction` | - |
+| Audio routing | `XR_OCULUS_audio_device_guid` | - |
+| 32-bit support | - | - |
+| Timestamp conversion | `XR_KHR_win32_convert_performance_counter_time` | - |
+| Advanced tracing | - | - |
+| Debugging with RenderDoc | - | - |
+
+[1] `XrCompositionLayerQuad::eyeVisibility` is ignored and assumed to be `XR_EYE_VISIBILITY_BOTH`.
+
+[2] When using `XR_KHR_vulkan_enable`, care must be taken by the application to enable timeline semaphores (append a `VkPhysicalDeviceTimelineSemaphoreFeatures` struct to the call to `vkCreateDevice()`).
+
+[3] Oculus Touch controller is supported. Additional capabilities of the Oculus Touch Pro controller are not supported. Additional haptics capabilities such as buffered haptics are not supported.
