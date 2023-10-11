@@ -53,7 +53,7 @@ This list is provisional and based on reports from users. More applications may 
 | OpenBrush | Yes | |
 | ParaView | Yes | |
 | Pavlov VR | Yes |
-| Phasmophobia | Broken | Hangs at loading screen |
+| Phasmophobia | Yes | Must start from Steam with "Play" button |
 | Pistol Whip | Yes | |
 | PLAY'A VR Video Player | Yes | |
 | Praymod's UEVR injector | Yes | |
