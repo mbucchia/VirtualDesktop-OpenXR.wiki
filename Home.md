@@ -89,8 +89,6 @@ Other OpenXR tools are supported as well. List of what is known to work or not w
 
 Download the latest version from the [Releases page](https://github.com/mbucchia/VirtualDesktop-OpenXR/releases). Find the installer program under **Assets**, file `VirtualDesktop-OpenXR-<version>.msi`.
 
-You might need to install the latest [Visual C++ Redistributable](https://aka.ms/vs/17/release/vc_redist.x64.exe).
-
 Run the installer and follow the instructions to complete the installation.
 
 **THIS IS NOT A REPLACEMENT FOR THE VIRTUAL DESKTOP STREAMER! YOU MUST STILL DOWNLOAD AND INSTALL THE STREAMER FROM THE [OFFICIAL VIRTUAL DESKTOP WEBSITE](https://www.vrdesktop.net/).**
