@@ -39,8 +39,8 @@ This list is provisional and based on reports from users. More applications may 
 | Blender | Yes | |
 | Bonelab | Yes | |
 | Brink Traveler | Not tested | |
-| Contractors | Yes | Contractors can use OpenXR when using `-hmd=openxr` from the command-line |
-| Digital Combat Simulator | Yes | DCS has support for OpenXR when using the multi-threaded version or by using `--force_OpenXR` from the command-line with the single-threaded version |
+| Contractors | Yes | Must start with `-hmd=openxr` command-line parameters |
+| Digital Combat Simulator | Yes | DCS has support for OpenXR when using the multi-threaded version<br>If using the single-threaded version, you must start with `--force_OpenXR` command-line parameters |
 | Everslaught | Not tested | |
 | Enscape 3D | Yes | |
 | Flight Simulator 2020 | Yes | |
@@ -49,7 +49,7 @@ This list is provisional and based on reports from users. More applications may 
 | iRacing | Yes | |
 | Light Brigade | Not tested | |
 | Minecraft for Windows | Broken | Starts in flat-screen |
-| Onward | Yes | Must use Oculus store edition |
+| Onward | Yes | Must start with `-vrmode oculus` command-line parameters |
 | OpenBrush | Yes | |
 | ParaView | Yes | |
 | Pavlov VR | Yes |
@@ -64,7 +64,7 @@ This list is provisional and based on reports from users. More applications may 
 | Vail | Yes | |
 | War Thunder | Yes | |
 | Whirligig | Yes | |
-| X-Plane 12 | Yes | X-Plane 12 has support for OpenXR when using `--open_xr` from the command-line |
+| X-Plane 12 | Yes | Must start with `--open_xr` command-line parameters |
 
 ---
 
