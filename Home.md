@@ -61,6 +61,7 @@ This list is provisional and based on reports from users. More applications may 
 | Substance 3D Modeler | Yes | |
 | theBlu | Yes | |
 | Uberlaufer | Not tested | |
+| Universe Sandbox | Yes | |
 | Vail | Yes | |
 | War Thunder | Yes | |
 | Whirligig | Yes | |
