@@ -33,6 +33,7 @@ This list is provisional and based on reports from users. More applications may 
 
 | Application | Supported? | Notes |
 | --- | --- | --- |
+| Autodesk VRED | Yes | |
 | Bear Saber | Yes | |
 | BeamNG.drive | Yes | |
 | Blender | Yes | |
@@ -50,17 +51,19 @@ This list is provisional and based on reports from users. More applications may 
 | Minecraft for Windows | Broken | Starts in flat-screen |
 | Onward | Yes | Must use Oculus store edition |
 | OpenBrush | Yes | |
+| ParaView | Yes | |
 | Pavlov VR | Yes |
 | Phasmophobia | Broken | Hangs at loading screen |
 | Pistol Whip | Yes | |
 | PLAY'A VR Video Player | Yes | |
 | Praymod's UEVR injector | Yes | |
-| RuinsMagus | Not tested | |
+| RuinsMagus | Yes | |
+| Substance 3D Modeler | Yes | |
 | theBlu | Yes | |
 | Uberlaufer | Not tested | |
 | Vail | Yes | |
 | War Thunder | Yes | |
-| Whirligig | Not tested | |
+| Whirligig | Yes | |
 | X-Plane 12 | Yes | X-Plane 12 has support for OpenXR when using `--open_xr` from the command-line |
 
 ---
