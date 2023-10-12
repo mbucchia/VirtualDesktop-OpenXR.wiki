@@ -52,3 +52,5 @@ Other OpenXR tools are supported as well. List of what is known to work or not w
 | Quad-Views-Foveated | Yes | |
 | OpenKneeboard | Yes | |
 | OpenComposite | Yes | Provided as-is without additional technical support |
+| OpenXR-MotionCompensation | Not tested | |
+| XRNeckSafer | Not tested | |
