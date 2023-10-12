@@ -31,54 +31,7 @@ Before installing, check the compatibility tables below for both hardware and ap
 
 ## Application compatibility
 
-This list is provisional and based on reports from users. More applications may be supported. Experiment and report your findings! 
-
-| Application | Supported? | Notes |
-| --- | --- | --- |
-| Autodesk VRED | Yes | |
-| Bear Saber | Yes | |
-| BeamNG.drive | Yes | |
-| Blender | Yes | |
-| Bonelab | Yes | |
-| Brink Traveler | Not tested | |
-| Contractors | Yes | Must start with `-hmd=openxr` command-line parameters |
-| Digital Combat Simulator | Yes | DCS has support for OpenXR when using the multi-threaded version<br>If using the single-threaded version, you must start with `--force_OpenXR` command-line parameters |
-| Everslaught | Not tested | |
-| Enscape 3D | Yes | |
-| Flight Simulator 2020 | Yes | |
-| Ghosts of Tabor | Yes | Must use Oculus store edition |
-| Hubris | Yes| |
-| iRacing | Yes | |
-| Light Brigade | Not tested | |
-| Minecraft for Windows | Broken | Starts in flat-screen |
-| Onward | Yes | Must start with `-vrmode oculus` command-line parameters |
-| OpenBrush | Yes | |
-| ParaView | Yes | |
-| Pavlov VR | Yes |
-| Phasmophobia | Yes | Must start from Steam with 'Play' button |
-| Pistol Whip | Yes | |
-| PLAY'A VR Video Player | Yes | |
-| Praymod's UEVR injector | Yes | |
-| RuinsMagus | Yes | |
-| Substance 3D Modeler | Yes | |
-| theBlu | Yes | |
-| Uberlaufer | Not tested | |
-| Universe Sandbox | Yes | |
-| Vail | Yes | |
-| War Thunder | Yes | |
-| Whirligig | Yes | |
-| X-Plane 12 | Yes | Must start with `--open_xr` command-line parameters |
-
----
-
-Other OpenXR tools are supported as well. List of what is known to work or not work so far:
-
-| Application | Supported? | Notes |
-| --- | --- | --- |
-| OpenXR Toolkit | Yes | |
-| Quad-Views-Foveated | Yes | |
-| OpenKneeboard | Yes | |
-| OpenComposite | Yes | Provided as-is without additional technical support |
+See the [[Application Compatibility] page.
 
 # Setup
 
