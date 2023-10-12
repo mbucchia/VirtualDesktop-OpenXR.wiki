@@ -2,11 +2,17 @@
 
 This program is an implementation of the OpenXR standard for _[Virtual Desktop](https://www.vrdesktop.net/)_ on Windows. It allows you to run OpenXR applications without SteamVR.
 
+#### What if I use Oculus Link?
+
+You are covered too! _VirtualDesktopXR_ detects whether the _Virtual Desktop Streamer_ is running and connected and if it is not, _VirtualDesktopXR_ will attempt to use Oculus Link instead!
+
+## Disclaimers
+
 DISCLAIMER: This runtime is not officially conformant per Khronos standards: it cannot be called "conformant" nor use the OpenXR trademark and logo. However, the runtime passes the majority of OpenXR conformance tests and the reason for not seeking official conformance is the required $30,000 adopter fee.
 
 DISCLAIMER: This software is distributed as-is, without any warranties or conditions of any kind. Use at your own risks.
 
-##### Table of Contents
+## Table of Contents
 
 1. [Compatibility](#compatibility)
 1. [Setup](#setup)
