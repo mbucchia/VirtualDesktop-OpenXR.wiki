@@ -67,7 +67,11 @@ Find the 'VirtualDesktop-OpenXR' runtime and click 'Make active'.
 
   ![image](https://github.com/mbucchia/VirtualDesktop-OpenXR/assets/69611560/18798073-7aca-4148-9724-89f977a56c60)
 
-2) You can join the [OpenXR Toolkit Discord](https://discord.gg/WXFshwMnke) for support, specifically the `#oculus-technical` channel.
+2) Make sure your application uses OpenXR! **Supporting OpenXR is a decision made by the developers of each application.** It is not something you can force an application to do if that application was not developed for OpenXR.
+
+There is no universal way to tell whether an application can use OpenXR, see the [[Application Compatibility]] page for more information.
+
+3) You can join the [OpenXR Toolkit Discord](https://discord.gg/WXFshwMnke) for support, specifically the `#oculus-technical` channel.
 
 **IF YOU DON'T INCLUDE YOUR LOG FILE AND A CLEAR EXPLANATION OF YOUR ISSUE, YOUR MESSAGE WILL BE IGNORED.**
 
