@@ -1,3 +1,5 @@
+# OpenXR Applications
+
 **This list is provisional and based on reports from users.** More applications may be supported. Experiment and report your findings! 
 
 | Application | Supported? | Notes |
@@ -36,7 +38,11 @@
 | Whirligig | Yes | |
 | X-Plane 12 | Yes | Must start with `--open_xr` command-line parameters |
 
----
+# Does it work with VRChat?
+
+Let's get this one out of the way: **VRCHAT DOES NOT USE OPENXR** and therefore **VRCHAT IS NOT COMPATIBLE**.
+
+# OpenXR Tools
 
 Other OpenXR tools are supported as well. List of what is known to work or not work so far:
 
