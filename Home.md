@@ -76,6 +76,7 @@ Other OpenXR tools are supported as well. List of what is known to work or not w
 | OpenXR Toolkit | Yes | |
 | Quad-Views-Foveated | Yes | |
 | OpenKneeboard | Yes | |
+| OpenComposite | Yes | Provided as-is without additional technical support |
 
 # Setup
 
