@@ -30,5 +30,4 @@ PRIVACY WARNING: The trace may contain some personal information such as your Wi
 
 ---
 
-7) ZIP up the file `VDXR.etl` (very important, these files are highly compressible) and send it to the developer / attach it to the issue.
-
+7) ZIP up the file `VDXR.etl` created in the `%ProgramFiles%\Virtual Desktop OpenXR` folder. This step is very important, these files are highly compressible. Send it to the developer / attach it to the issue.
