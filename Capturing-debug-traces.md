@@ -22,7 +22,7 @@ PRIVACY WARNING: The trace may contain some personal information such as your Wi
 
 ---
 
-4) Start your application or game and reproduce the crash/issue
+5) Start your application or game and reproduce the crash/issue
 
 ---
 
