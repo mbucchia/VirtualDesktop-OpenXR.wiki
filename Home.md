@@ -1,6 +1,6 @@
 # Welcome to the VirtualDesktopXR wiki!
 
-This program is an implementation of the OpenXR standard for Virtual Desktop on Windows. It allows you to run OpenXR applications without SteamVR.
+This program is an implementation of the OpenXR standard for _[Virtual Desktop](https://www.vrdesktop.net/)_ on Windows. It allows you to run OpenXR applications without SteamVR.
 
 DISCLAIMER: This runtime is not officially conformant per Khronos standards: it cannot be called "conformant" nor use the OpenXR trademark and logo. However, the runtime passes the majority of OpenXR conformance tests and the reason for not seeking official conformance is the required $30,000 adopter fee.
 
@@ -53,7 +53,7 @@ This list is provisional and based on reports from users. More applications may 
 | OpenBrush | Yes | |
 | ParaView | Yes | |
 | Pavlov VR | Yes |
-| Phasmophobia | Yes | Must start from Steam with "Play" button |
+| Phasmophobia | Yes | Must start from Steam with 'Play' button |
 | Pistol Whip | Yes | |
 | PLAY'A VR Video Player | Yes | |
 | Praymod's UEVR injector | Yes | |
@@ -82,7 +82,7 @@ Other OpenXR tools are supported as well. List of what is known to work or not w
 
 ## Download & installation
 
-**PLEASE DO NOT HOTLINK TO THE DOWNLOAD LINK BELOW - INSTEAD LINK TO THIS PAGE THAT COMES WITH BOTH THE DOWNLOAD LINK AND ALL THE NECESSARY INSTRUCTIONS! THANK YOU**
+**PLEASE DO NOT HOTLINK TO THE DOWNLOAD LINK BELOW - INSTEAD LINK TO THIS PAGE THAT COMES WITH BOTH THE DOWNLOAD LINK AND ALL THE NECESSARY INSTRUCTIONS! THANK YOU.**
 
 **Release is not public yet! Thank you for your patience!**
 
@@ -94,13 +94,21 @@ Run the installer and follow the instructions to complete the installation.
 
 **THIS IS NOT A REPLACEMENT FOR THE VIRTUAL DESKTOP STREAMER! YOU MUST STILL DOWNLOAD AND INSTALL THE STREAMER FROM THE [OFFICIAL VIRTUAL DESKTOP WEBSITE](https://www.vrdesktop.net/).**
 
+## Is it working?
+
+**THIS STEP REQUIRES VIRTUAL DESKTOP 1.29.1 OR HIGHER.**
+
+If all went well, you can check if an application is using _VirtualDesktopXR_ by bringing up the _Virtual Desktop_ performance overlay and look for the 'Runtime'. If the value reads 'OpenXR', then it means the application is using _VirtualDesktopXR_.
+
+![image](https://github.com/mbucchia/VirtualDesktop-OpenXR/assets/69611560/17b9503c-1f62-4866-9d05-168d5e3a0d42)
+
 # Troubleshooting
 
-1) Make sure that VirtualDesktopXR is set as your OpenXR runtime.
+1) Make sure that _VirtualDesktopXR_ is set as your OpenXR runtime.
 
 Download the [XR Runtime Picker](https://github.com/rpavlik/xr-picker/releases) ([direct download link](https://github.com/rpavlik/xr-picker/releases/download/2.2.0/xr-picker-2.2.0-windows-build.zip)).
 
-Find the "VirtualDesktop-OpenXR" runtime and click "Make active".
+Find the 'VirtualDesktop-OpenXR' runtime and click 'Make active'.
 
   ![image](https://github.com/mbucchia/VirtualDesktop-OpenXR/assets/69611560/18798073-7aca-4148-9724-89f977a56c60)
 
