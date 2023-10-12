@@ -25,7 +25,7 @@ Before installing, check the compatibility tables below for both hardware and ap
 | Headset | Compatible? |
 | --- | --- |
 | Oculus Quest 2 | Yes |
-| Oculus Quest 3 | Not tested |
+| Oculus Quest 3 | Yes |
 | Oculus Quest Pro | Yes |
 | Pico Neo 4 | Yes |
 
