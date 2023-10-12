@@ -31,7 +31,7 @@ Before installing, check the compatibility tables below for both hardware and ap
 
 ## Application compatibility
 
-See the [[Application Compatibility] page.
+See the [[Application Compatibility]] page.
 
 # Setup
 
