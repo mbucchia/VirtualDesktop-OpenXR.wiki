@@ -1,6 +1,8 @@
 # OpenXR Applications
 
-**This list is provisional and based on reports from users.** More applications may be supported. Experiment and report your findings! 
+**This list is provisional and based on reports from users.** More applications may be supported.
+
+Experiment and report your findings! See an app that's working and not in the list? Let us know by [filing an issue or joining our Discord](https://github.com/mbucchia/VirtualDesktop-OpenXR/issues/new/choose).
 
 | Application | Supported? | Notes |
 | --- | --- | --- |
