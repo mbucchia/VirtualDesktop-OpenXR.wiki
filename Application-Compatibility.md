@@ -6,6 +6,7 @@ Experiment and report your findings! See an app that's working and not in the li
 
 | Application | Supported? | Notes |
 | --- | --- | --- |
+| A Township Tale | Yes | Must select 'Oculus' mode in the launcher |
 | Autodesk VRED | Yes | |
 | Bear Saber | Yes | |
 | BeamNG.drive | Yes | |
