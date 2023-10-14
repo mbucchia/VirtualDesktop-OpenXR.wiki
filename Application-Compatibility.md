@@ -22,7 +22,8 @@ Experiment and report your findings! See an app that's working and not in the li
 | Hubris | Yes| |
 | iRacing | Yes | |
 | Light Brigade | Not tested | |
-| Minecraft for Windows | Broken | Starts in flat-screen |
+| Minecraft for Windows | Broken | Being investigated |
+| Microsoft Edge (WebXR) | Broken | Being investigated |
 | Onward | Yes | Must start with `-vrmode oculus` command-line parameters |
 | OpenBrush | Yes | |
 | ParaView | Yes | |
