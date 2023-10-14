@@ -40,6 +40,8 @@ Experiment and report your findings! See an app that's working and not in the li
 | War Thunder | Yes | |
 | Whirligig | Yes | |
 | X-Plane 12 | Yes | Must start with `--open_xr` command-line parameters |
+| Zenith: The Last City | Broken | Being investigated |
+| Zero Caliber | Broken | Being investigated |
 
 # Does it work with VRChat?
 
@@ -54,6 +56,6 @@ Other OpenXR tools are supported as well. List of what is known to work or not w
 | OpenXR Toolkit | Yes | |
 | Quad-Views-Foveated | Yes | |
 | OpenKneeboard | Yes | |
+| XRNeckSafer | Yes | |
 | OpenComposite | Yes | Provided as-is without additional technical support |
 | OpenXR-MotionCompensation | Not tested | |
-| XRNeckSafer | Not tested | |
