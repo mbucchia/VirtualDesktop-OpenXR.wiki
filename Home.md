@@ -51,7 +51,7 @@ Run the installer and follow the instructions to complete the installation.
 
 ## Is it working?
 
-**THIS STEP REQUIRES VIRTUAL DESKTOP 1.29.1 OR HIGHER.**
+**THIS VISUAL INDICATOR IS ONLY AVAILABLE VIRTUAL DESKTOP 1.29.1 OR HIGHER.**
 
 If all went well, you can check if an application is using _VirtualDesktopXR_ by bringing up the _Virtual Desktop_ performance overlay and look for the 'Runtime'. If the value reads 'OpenXR', then it means the application is using _VirtualDesktopXR_.
 
