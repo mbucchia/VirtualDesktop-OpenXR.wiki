@@ -39,7 +39,7 @@ See the [[Application Compatibility]] page.
 <!--
 **PLEASE DO NOT HOTLINK TO THE DOWNLOAD LINK BELOW - INSTEAD LINK TO THIS PAGE THAT COMES WITH BOTH THE DOWNLOAD LINK AND ALL THE NECESSARY INSTRUCTIONS! THANK YOU.**
 -->
-**Release is not public yet! Thank you for your patience!**
+**Release is not public yet! Thank you for your patience!** This page is only available for private beta testers.
 
 <!-- **Quick download link:** [VirtualDesktop-OpenXR-1.0.0.msi](https://github.com/mbucchia/Quad-Views-Foveated/releases/download/1.0.0/VirtualDesktop-OpenXR-1.0.0.msi)
 
