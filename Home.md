@@ -36,27 +36,28 @@ See the [[Application Compatibility]] page.
 # Setup
 
 ## Download & installation
-
+<!--
 **PLEASE DO NOT HOTLINK TO THE DOWNLOAD LINK BELOW - INSTEAD LINK TO THIS PAGE THAT COMES WITH BOTH THE DOWNLOAD LINK AND ALL THE NECESSARY INSTRUCTIONS! THANK YOU.**
-
+-->
 **Release is not public yet! Thank you for your patience!**
 
-<!-- **Quick download link:** [VirtualDesktop-OpenXR-1.0.0.msi](https://github.com/mbucchia/Quad-Views-Foveated/releases/download/1.0.0/VirtualDesktop-OpenXR-1.0.0.msi) -->
+<!-- **Quick download link:** [VirtualDesktop-OpenXR-1.0.0.msi](https://github.com/mbucchia/Quad-Views-Foveated/releases/download/1.0.0/VirtualDesktop-OpenXR-1.0.0.msi)
 
 Download the latest version from the [Releases page](https://github.com/mbucchia/VirtualDesktop-OpenXR/releases). Find the installer program under **Assets**, file `VirtualDesktop-OpenXR-<version>.msi`.
 
 Run the installer and follow the instructions to complete the installation.
 
 **THIS IS NOT A REPLACEMENT FOR THE VIRTUAL DESKTOP STREAMER! YOU MUST STILL DOWNLOAD AND INSTALL THE STREAMER FROM THE [OFFICIAL VIRTUAL DESKTOP WEBSITE](https://www.vrdesktop.net/).**
-
+-->
+<!--
 ## Is it working?
 
-**THIS VISUAL INDICATOR IS ONLY AVAILABLE VIRTUAL DESKTOP 1.29.1 OR HIGHER.**
+**THIS VISUAL INDICATOR IS ONLY AVAILABLE WITH VIRTUAL DESKTOP 1.29.1 OR HIGHER.**
 
 If all went well, you can check if an application is using _VirtualDesktopXR_ by bringing up the _Virtual Desktop_ performance overlay and look for the 'Runtime'. If the value reads 'OpenXR', then it means the application is using _VirtualDesktopXR_.
 
 ![image](https://github.com/mbucchia/VirtualDesktop-OpenXR/assets/69611560/17b9503c-1f62-4866-9d05-168d5e3a0d42)
-
+-->
 # Troubleshooting
 
 1) Make sure that _VirtualDesktopXR_ is set as your OpenXR runtime.
