@@ -67,13 +67,9 @@ If all went well, you can check if an application is using _VirtualDesktopXR_ by
 
 When using the "Launch SteamVR" button or running a game from the "Games" tab inside _Virtual Desktop_, **the SteamVR OpenXR runtime will be automatically selected.**
 
-In order to use _VirtualDesktopXR_, you must:
+In order to use _VirtualDesktopXR_ instead, you must:
 
-1) Make sure that _VirtualDesktopXR_ is set as your OpenXR runtime.
-
-Download the [XR Runtime Picker](https://github.com/rpavlik/xr-picker/releases) ([direct download link](https://github.com/rpavlik/xr-picker/releases/download/2.2.0/xr-picker-2.2.0-windows-build.zip)).
-
-Find the 'VirtualDesktop-OpenXR' runtime and click 'Make active'.
+1) Make sure that _VirtualDesktopXR_ is set as your OpenXR runtime. Download the [XR Runtime Picker](https://github.com/rpavlik/xr-picker/releases) ([direct download link](https://github.com/rpavlik/xr-picker/releases/download/2.2.0/xr-picker-2.2.0-windows-build.zip)). Find the 'VirtualDesktop-OpenXR' runtime and click 'Make active'.
 
   ![image](https://github.com/mbucchia/VirtualDesktop-OpenXR/assets/69611560/18798073-7aca-4148-9724-89f977a56c60)
 
@@ -81,17 +77,11 @@ Find the 'VirtualDesktop-OpenXR' runtime and click 'Make active'.
  
 # Troubleshooting
 
-1) Make sure that _VirtualDesktopXR_ is set as your OpenXR runtime.
-
-Download the [XR Runtime Picker](https://github.com/rpavlik/xr-picker/releases) ([direct download link](https://github.com/rpavlik/xr-picker/releases/download/2.2.0/xr-picker-2.2.0-windows-build.zip)).
-
-Find the 'VirtualDesktop-OpenXR' runtime and click 'Make active'.
+1) Make sure that _VirtualDesktopXR_ is set as your OpenXR runtime. Download the [XR Runtime Picker](https://github.com/rpavlik/xr-picker/releases) ([direct download link](https://github.com/rpavlik/xr-picker/releases/download/2.2.0/xr-picker-2.2.0-windows-build.zip)). Find the 'VirtualDesktop-OpenXR' runtime and click 'Make active'.
 
   ![image](https://github.com/mbucchia/VirtualDesktop-OpenXR/assets/69611560/18798073-7aca-4148-9724-89f977a56c60)
 
-2) Make sure your application uses OpenXR! **Supporting OpenXR is a decision made by the developers of each application.** It is not something you can force an application to do if that application was not developed for OpenXR.
-
-There is no universal way to tell whether an application can use OpenXR, see the [[Application Compatibility]] page for more information.
+2) Make sure your application uses OpenXR! **Supporting OpenXR is a decision made by the developers of each application.** It is not something you can force an application to do if that application was not developed for OpenXR. There is no universal way to tell whether an application can use OpenXR, see the [[Application Compatibility]] page for more information.
 
 3) If none of the above helped, you can [file an issue or join our Discord](https://github.com/mbucchia/VirtualDesktop-OpenXR/issues/new/choose) to ask for support.
 
