@@ -10,6 +10,7 @@ The following features/extensions are supported:
 | Projection layers | - | - |
 | Quad layers | - | [1] |
 | Cylinder layers | `XR_KHR_composition_layer_cylinder` | [1] |
+| Cubemap layers | `XR_KHR_composition_layer_cube` | [1] |
 | Depth submission | `XR_KHR_composition_layer_depth` | - |
 | Direct3D 11 | `XR_KHR_D3D11_enable` | - |
 | Direct3D 12 | `XR_KHR_D3D12_enable` | - |
@@ -18,8 +19,11 @@ The following features/extensions are supported:
 | Hidden area mesh | `XR_KHR_visibility_mask` | - |
 | Stage reference space | - | - |
 | Motion controllers | - | [3] |
+| Palm pose | `XR_EXT_palm_pose` | - |
 | Quest Pro eye tracking | `XR_EXT_eye_gaze_interaction` | - |
+| Quest Pro face tracking | `XR_FB_face_tracking`, `XR_FB_eye_tracking_social` | - |
 | Audio routing | `XR_OCULUS_audio_device_guid` | - |
+| Headless mode | `XR_MND_headless` | - |
 | 32-bit support | - | - |
 | Timestamp conversion | `XR_KHR_win32_convert_performance_counter_time` | - |
 | Advanced tracing | - | - |
