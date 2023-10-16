@@ -12,6 +12,7 @@ DISCLAIMER: This software is distributed as-is, without any warranties or condit
 
 1. [Compatibility](#compatibility)
 1. [Setup](#setup)
+1. [Running games](#running-games)
 1. [Troubleshooting](#troubleshooting)
 1. [Removal](#removal)
 1. [Donate](#donate)
@@ -43,7 +44,7 @@ See the [[Application Compatibility]] page.
 <!--
 **PLEASE DO NOT HOTLINK TO THE DOWNLOAD LINK BELOW - INSTEAD LINK TO THIS PAGE THAT COMES WITH BOTH THE DOWNLOAD LINK AND ALL THE NECESSARY INSTRUCTIONS! THANK YOU.**
 -->
-**Release is not public yet! Thank you for your patience!** This page is only available for private beta testers.
+**RELEASE IS NOT PUBLIC YET! Thank you for your patience!** This page is only available for private beta testers.
 
 <!-- **Quick download link:** [VirtualDesktop-OpenXR-1.0.0.msi](https://github.com/mbucchia/Quad-Views-Foveated/releases/download/1.0.0/VirtualDesktop-OpenXR-1.0.0.msi)
 
@@ -52,8 +53,7 @@ Download the latest version from the [Releases page](https://github.com/mbucchia
 Run the installer and follow the instructions to complete the installation.
 
 **THIS IS NOT A REPLACEMENT FOR THE VIRTUAL DESKTOP STREAMER! YOU MUST STILL DOWNLOAD AND INSTALL THE STREAMER FROM THE [OFFICIAL VIRTUAL DESKTOP WEBSITE](https://www.vrdesktop.net/).**
--->
-<!--
+
 ## Is it working?
 
 **THIS VISUAL INDICATOR IS ONLY AVAILABLE WITH VIRTUAL DESKTOP 1.29.1 OR HIGHER.**
@@ -62,6 +62,23 @@ If all went well, you can check if an application is using _VirtualDesktopXR_ by
 
 ![image](https://github.com/mbucchia/VirtualDesktop-OpenXR/assets/69611560/17b9503c-1f62-4866-9d05-168d5e3a0d42)
 -->
+
+# Running games
+
+When using the "Launch SteamVR" button or running a game from the "Games" tab inside _Virtual Desktop_, **the SteamVR OpenXR runtime will be automatically selected.**
+
+In order to use _VirtualDesktopXR_, you must:
+
+1) Make sure that _VirtualDesktopXR_ is set as your OpenXR runtime.
+
+Download the [XR Runtime Picker](https://github.com/rpavlik/xr-picker/releases) ([direct download link](https://github.com/rpavlik/xr-picker/releases/download/2.2.0/xr-picker-2.2.0-windows-build.zip)).
+
+Find the 'VirtualDesktop-OpenXR' runtime and click 'Make active'.
+
+  ![image](https://github.com/mbucchia/VirtualDesktop-OpenXR/assets/69611560/18798073-7aca-4148-9724-89f977a56c60)
+
+2) Run your game directly from the Windows Desktop, Start Menu, or File Explorer. You may create shortcuts to your games, but please note that certain games require additional parameters when being launched. See the [[Application Compatibility]] page for more information on each specific game.
+ 
 # Troubleshooting
 
 1) Make sure that _VirtualDesktopXR_ is set as your OpenXR runtime.
