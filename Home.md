@@ -29,6 +29,10 @@ Before installing, check the compatibility tables below for both hardware and ap
 | Oculus Quest Pro | Yes |
 | Pico Neo 4 | Yes |
 
+**About Oculus Link?**
+
+_VirtualDesktopXR_ detects whether the _Virtual Desktop Streamer_ is running and connected and if it is not, _VirtualDesktopXR_ will attempt to use Oculus Link instead. Note that when using Oculus Link, eye/face tracking is not supported.
+
 ## Application compatibility
 
 See the [[Application Compatibility]] page.
