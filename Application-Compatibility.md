@@ -19,6 +19,7 @@ Experiment and report your findings! See an app that's working and not in the li
 | Enscape 3D | Yes | |
 | Flight Simulator 2020 | Yes | |
 | Ghosts of Tabor | Yes | Must use Oculus store edition |
+| GOLF+ | Yes | |
 | Hubris | Yes| |
 | iRacing | Yes | |
 | Light Brigade | Not tested | |
