@@ -32,7 +32,7 @@ Experiment and report your findings! See an app that's working and not in the li
 | Phasmophobia | Yes | Must start from Steam with 'Play' button |
 | Pistol Whip | Yes | |
 | PLAY'A VR Video Player | Yes | |
-| Praymod's UEVR injector | Yes | |
+| Praydog's UEVR injector | Yes | |
 | RuinsMagus | Yes | |
 | Substance 3D Modeler | Yes | |
 | theBlu | Yes | |
