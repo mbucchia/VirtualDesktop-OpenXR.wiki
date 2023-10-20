@@ -10,7 +10,7 @@ PRIVACY WARNING: The trace may contain some personal information such as your Wi
 
 ---
 
-3) Right click on `Cepture-ETL.bat` and select 'Run as Administrator'.
+3) Right click on `Capture-ETL.bat` and select 'Run as Administrator'.
 
   ![image](https://github.com/mbucchia/VirtualDesktop-OpenXR/assets/69611560/46ab5fce-a92b-439b-83b7-e6cfbfdbc3ce)
 
