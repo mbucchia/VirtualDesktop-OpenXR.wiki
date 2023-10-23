@@ -23,7 +23,7 @@ See the [[Application Compatibility]] page.
 
 There are two version of _VirtualDesktopXR_, with very important differences to understand:
 
-- The version bundled with _Virtual Desktop_. This version is installed as part of _Virtual Desktop_ since version 1.29.3. It is the preferred way to get and use _VirtualDesktopXR_. This version is fully integrated with _Virtual Desktop_ and can be activated through the Virtual Desktop settings. This version supports _Virtual Desktop_ and all the devices that it works with (Quest, Pico) and nothing else.
+- The version bundled with _Virtual Desktop_. This version is installed as part of _Virtual Desktop_ since version 1.29.3. It is the preferred way to get and use _VirtualDesktopXR_. This version is fully integrated with _Virtual Desktop_ and can be activated through the Virtual Desktop settings. This version works exclusively with _Virtual Desktop_ and all the devices that it works with (Quest, Pico).
 
   ![image](https://github.com/mbucchia/VirtualDesktop-OpenXR/assets/69611560/3d376222-665a-42ca-8bfe-40acf06dc1d8)
 
