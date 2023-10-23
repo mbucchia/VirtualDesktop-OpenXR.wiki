@@ -4,7 +4,7 @@ PRIVACY WARNING: The trace may contain some personal information such as your Wi
 
 ---
 
-2) Go to the _VirtualDesktopXR_ installation folder: you can copy this string into your File Explorer to be taken directly to the correct folder: `%ProgramFiles%\Virtual Desktop OpenXR`.
+2) Go to the _VirtualDesktopXR_ installation folder: you can copy this string into your File Explorer to be taken directly to the correct folder: `%ProgramFiles%\Virtual Desktop\OpenXR`.
 
   ![image](https://github.com/mbucchia/VirtualDesktop-OpenXR/assets/69611560/9c75a269-a974-4251-bee3-36167108b37a)
 
@@ -30,4 +30,4 @@ PRIVACY WARNING: The trace may contain some personal information such as your Wi
 
 ---
 
-7) ZIP up the file `VDXR.etl` created in the `%ProgramFiles%\Virtual Desktop OpenXR` folder. This step is very important, these files are highly compressible. Send it to the developer / attach it to the issue.
+7) ZIP up the file `VDXR.etl` created in the `%ProgramFiles%\Virtual Desktop\OpenXR` folder. This step is very important, these files are highly compressible. Send it to the developer / attach it to the issue.
