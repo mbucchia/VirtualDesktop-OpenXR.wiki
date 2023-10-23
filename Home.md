@@ -8,9 +8,7 @@ DISCLAIMER: This software is distributed as-is, without any warranties or condit
 
 1. [Compatibility](#compatibility)
 1. [Setup](#setup)
-1. [Running games](#running-games)
 1. [Troubleshooting](#troubleshooting)
-1. [Removal](#removal)
 1. [Donate](#donate)
 
 # Compatibility
@@ -25,7 +23,7 @@ See the [[Application Compatibility]] page.
 
 There are two version of _VirtualDesktopXR_, with very important differences to understand:
 
-- The version bundled with _Virtual Desktop_. This version is installed as part of _Virtual Desktop_ since version 1.29.3. It is the preferred way to get and use _VirtualDesktopXR_. That version is fully integrated with _Virtual Desktop_ and can be activated through the Virtual Desktop settings:
+- The version bundled with _Virtual Desktop_. This version is installed as part of _Virtual Desktop_ since version 1.29.3. It is the preferred way to get and use _VirtualDesktopXR_. That version is fully integrated with _Virtual Desktop_ and can be activated through the Virtual Desktop settings. This version supports _Virtual Desktop_ and all the devices that it works with (Quest, Pico) and nothing else.
 
   ![image](https://github.com/mbucchia/VirtualDesktop-OpenXR/assets/69611560/3d376222-665a-42ca-8bfe-40acf06dc1d8)
 
@@ -45,15 +43,15 @@ Note that the Standalone version is currently not available and should be releas
 Download the latest version from the [Releases page](https://github.com/mbucchia/VirtualDesktop-OpenXR/releases). Find the installer program under **Assets**, file `VirtualDesktop-OpenXR-<version>.msi`.
 
 Run the installer and follow the instructions to complete the installation.
+-->
 
 ## Is it working?
 
-**THIS VISUAL INDICATOR IS ONLY AVAILABLE WITH VIRTUAL DESKTOP 1.29.3 OR HIGHER.**
-
 If all went well, you can check if an application is using _VirtualDesktopXR_ by bringing up the _Virtual Desktop_ performance overlay and look for the 'Runtime'. If the value reads 'VDXR', then it means the application is using _VirtualDesktopXR_.
 
-![image](https://github.com/mbucchia/VirtualDesktop-OpenXR/assets/69611560/17b9503c-1f62-4866-9d05-168d5e3a0d42)
+  ![image](https://github.com/mbucchia/VirtualDesktop-OpenXR/assets/69611560/9373ff56-1f2d-4e8c-8c9e-06059664ccad)
 
+<!--
 # Running games
 
 When using the "Launch SteamVR" button or running a game from the "Games" tab inside _Virtual Desktop_, **the SteamVR OpenXR runtime will be automatically selected.**
@@ -74,6 +72,10 @@ In order to use _VirtualDesktopXR_ instead, you must:
 
   ![image](https://github.com/mbucchia/VirtualDesktop-OpenXR/assets/69611560/18798073-7aca-4148-9724-89f977a56c60)
 -->
+
+- Make sure _VirtualDesktopXR_ is selected as the OpenXR runtime in the _Virtual Desktop_ settings.
+
+  ![image](https://github.com/mbucchia/VirtualDesktop-OpenXR/assets/69611560/3d376222-665a-42ca-8bfe-40acf06dc1d8)
 
 - Make sure your application uses OpenXR! **Supporting OpenXR is a decision made by the developers of each application.** It is not something you can force an application to do if that application was not developed for OpenXR. There is no universal way to tell whether an application can use OpenXR, see the [[Application Compatibility]] page for more information.
 
