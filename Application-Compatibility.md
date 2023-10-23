@@ -8,7 +8,7 @@ Experiment and report your findings! See an app that's working and not in the li
 | --- | --- | --- |
 | A Township Tale | Yes | Must select 'Oculus' mode in the launcher |
 | Autodesk VRED | Yes | |
-| Bear Saber | Yes | |
+| Beat Saber | Yes | |
 | BeamNG.drive | Yes | |
 | Blender | Yes | |
 | Bonelab | Yes | |
