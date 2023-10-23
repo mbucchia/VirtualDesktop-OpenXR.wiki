@@ -23,7 +23,7 @@ See the [[Application Compatibility]] page.
 
 There are two version of _VirtualDesktopXR_, with very important differences to understand:
 
-- The version bundled with _Virtual Desktop_. This version is installed as part of _Virtual Desktop_ since version 1.29.3. It is the preferred way to get and use _VirtualDesktopXR_. This version is fully integrated with _Virtual Desktop_ and can be activated through the Virtual Desktop settings. This version works exclusively with _Virtual Desktop_ and all the devices that it works with (Quest, Pico).
+- The version bundled with _Virtual Desktop_. This version is installed as part of _Virtual Desktop_ since version 1.29.3. It is the preferred way to get and use _VirtualDesktopXR_. This version is fully integrated with _Virtual Desktop_ and can be activated through the Virtual Desktop settings. This version works exclusively with _Virtual Desktop_ and all the devices that it supports with (Quest, Pico).
 
   ![image](https://github.com/mbucchia/VirtualDesktop-OpenXR/assets/69611560/3d376222-665a-42ca-8bfe-40acf06dc1d8)
 
@@ -37,14 +37,14 @@ Note that the Standalone version is currently not available and should be releas
 
 _VirtualDesktopXR_ is currently available through the _Virtual Desktop_ BETA.
 
-**For Oculus users**
+### For Oculus users
 
 To install the beta version, navigate to the [store page of Virtual Desktop](https://www.meta.com/experiences/2017050365004772/) on the Meta website or phone app. Scroll down to the version number, click it and select the BETA channel.
 You will also need to manually install the [Beta Streamer](https://download.vrdesktop.net/files/beta/VirtualDesktop.Streamer.Setup.exe).
 
   ![image](https://github.com/mbucchia/VirtualDesktop-OpenXR/assets/69611560/713df50a-ea74-4dd7-9465-e81efb2cb1ec)
 
-**For Pico users**
+### For Pico users
 
 You can install this Beta by installing the APK from the [GitHub page](https://github.com/guygodin/VirtualDesktop/releases/tag/v1.29.3).
 You will also need to manually install the [Beta Streamer](https://download.vrdesktop.net/files/beta/VirtualDesktop.Streamer.Setup.exe).
