@@ -35,6 +35,22 @@ Note that the Standalone version is currently not available and should be releas
 
 ## Download & installation
 
+_VirtualDesktopXR_ is currently available through the _Virtual Desktop_ BETA.
+
+**For Oculus users**
+
+To install the beta version, navigate to the [store page of Virtual Desktop](https://www.meta.com/experiences/2017050365004772/) on the Meta website or phone app. Scroll down to the version number, click it and select the BETA channel.
+You will also need to manually install the [Beta Streamer](https://download.vrdesktop.net/files/beta/VirtualDesktop.Streamer.Setup.exe).
+
+  ![image](https://github.com/mbucchia/VirtualDesktop-OpenXR/assets/69611560/713df50a-ea74-4dd7-9465-e81efb2cb1ec)
+
+**For Pico users**
+
+You can install this Beta by installing the APK from the [GitHub page](https://github.com/guygodin/VirtualDesktop/releases/tag/v1.29.3).
+You will also need to manually install the [Beta Streamer](https://download.vrdesktop.net/files/beta/VirtualDesktop.Streamer.Setup.exe).
+
+  ![image](https://github.com/mbucchia/VirtualDesktop-OpenXR/assets/69611560/811ae3e8-ccb7-41d7-831d-03cf68de383b)
+
 <!--
 **PLEASE DO NOT HOTLINK TO THE DOWNLOAD LINK BELOW - INSTEAD LINK TO THIS PAGE THAT COMES WITH BOTH THE DOWNLOAD LINK AND ALL THE NECESSARY INSTRUCTIONS! THANK YOU.**
 
@@ -75,7 +91,7 @@ In order to use _VirtualDesktopXR_ instead, you must:
 
 - Make sure _VirtualDesktopXR_ is selected as the OpenXR runtime in the _Virtual Desktop_ settings.
 
-  ![image](https://github.com/mbucchia/VirtualDesktop-OpenXR/assets/69611560/3d376222-665a-42ca-8bfe-40acf06dc1d8)
+  ![image](https://github.com/mbucchia/VirtualDesktop-OpenXR/assets/69611560/f98412de-dc7c-4d46-b642-3cef65fa9096)
 
 - Make sure your application uses OpenXR! **Supporting OpenXR is a decision made by the developers of each application.** It is not something you can force an application to do if that application was not developed for OpenXR. There is no universal way to tell whether an application can use OpenXR, see the [[Application Compatibility]] page for more information.
 
