@@ -55,8 +55,8 @@ Other OpenXR tools are supported as well. List of what is known to work or not w
 
 | Application | Supported? | Notes |
 | --- | --- | --- |
-| OpenXR Toolkit | Yes | |
-| Quad-Views-Foveated | Yes | |
+| OpenXR Toolkit | Yes | This includes eye tracking features on Quest Pro |
+| Quad-Views-Foveated | Yes | This includes eye tracking features on Quest Pro |
 | OpenKneeboard | Yes | |
 | XRNeckSafer | Yes | |
 | OpenComposite | Yes | Provided as-is without additional technical support |
