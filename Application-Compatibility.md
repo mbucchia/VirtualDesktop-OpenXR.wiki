@@ -7,6 +7,7 @@ Experiment and report your findings! See an app that's working and not in the li
 | Application | Supported? | Notes |
 | --- | --- | --- |
 | A Township Tale | Yes | Must select 'Oculus' mode in the launcher |
+| Amid Evil | Yes | Must start with `-hmd=openxr` command-line parameters |
 | Autodesk VRED | Yes | |
 | Beat Saber | Yes | Must use new Beat Saber, the legacy/mod version does not support OpenXR |
 | BeamNG.drive | Yes | |
@@ -20,11 +21,15 @@ Experiment and report your findings! See an app that's working and not in the li
 | Flight Simulator 2020 | Yes | |
 | Ghosts of Tabor | Yes | Must use Oculus store edition |
 | GOLF+ | Yes | |
+| Green Hell VR | Yes | |
+| Grimlord | Yes | Must start with `-hmd=openxr` command-line parameters |
+| Hellsweeper | Broken | |
 | Hubris | Yes| |
 | iRacing | Yes | |
 | Light Brigade | Not tested | |
 | Minecraft for Windows | Broken | Being investigated |
 | Microsoft Edge (WebXR) | Broken | Being investigated |
+| Morrowind VR (OpenMW) | Yes | |
 | Onward | Yes | Must start with `-vrmode oculus` command-line parameters |
 | OpenBrush | Yes | |
 | ParaView | Yes | |
@@ -33,8 +38,10 @@ Experiment and report your findings! See an app that's working and not in the li
 | Pistol Whip | Yes | |
 | PLAY'A VR Video Player | Yes | |
 | Praydog's UEVR injector | Yes | |
+| Praydog's REFramework mods | Yes | |
 | RuinsMagus | Yes | |
 | Substance 3D Modeler | Yes | |
+| The 7th Guest | Yes | |
 | theBlu | Yes | |
 | Uberlaufer | Not tested | |
 | Universe Sandbox | Yes | |
