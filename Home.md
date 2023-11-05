@@ -46,7 +46,7 @@ You will also need to manually install the [Beta Streamer](https://download.vrde
 
 ### For Pico users
 
-You can install this Beta by installing the APK from the [GitHub page](https://github.com/guygodin/VirtualDesktop/releases/tag/v1.29.3).
+You can install this Beta by installing the APK from the [GitHub page](https://github.com/guygodin/VirtualDesktop/releases).
 You will also need to manually install the [Beta Streamer](https://download.vrdesktop.net/files/beta/VirtualDesktop.Streamer.Setup.exe).
 
   ![image](https://github.com/mbucchia/VirtualDesktop-OpenXR/assets/69611560/811ae3e8-ccb7-41d7-831d-03cf68de383b)
