@@ -1,4 +1,4 @@
-# Welcome to the VirtualDesktopXR wiki!
+# Welcome to the VirtualDesktopXR (VDXR) wiki!
 
 _VirtualDesktopXR_ (VDXR) is an open source implementation of the OpenXR standard for _[Virtual Desktop](https://www.vrdesktop.net/)_ on Windows. It allows you to run OpenXR applications without SteamVR.
 
@@ -6,12 +6,82 @@ DISCLAIMER: This software is distributed as-is, without any warranties or condit
 
 ##### Table of Contents
 
+1. [What is it, and why do I want it?](#what-is-it-and-why-do-i-want-it)
 1. [Compatibility](#compatibility)
 1. [Setup](#setup)
 1. [Troubleshooting](#troubleshooting)
 1. [Donate](#donate)
 
+# What is it, and why do I want it?
+
+OpenXR is the new standard for developing VR applications. It is the successor of OpenVR (the standard set by SteamVR) and OVR (the vendor-specific interface defined by Meta/Oculus).
+
+**OpenXR is not software**, it is not something you "install" on your PC. It is not something you "choose to use" with you applications or games. The **developer of your application or game** chooses whether they will use OpenXR as a standard when developing their application. You, the **end user** then chooses which implementation of OpenXR you will use on your PC.
+
+![image](https://github.com/mbucchia/VirtualDesktop-OpenXR/assets/69611560/7ba865e6-55d2-46cd-92e2-d59e4bdf3ee3)
+
+How to choose which implementation of OpenXR (or "OpenXR runtime") should I use?
+
+It depends on a lot of things... Here are some pointers below.
+
+---
+
+## Oculus OpenXR (available for Meta Quest headsets only)
+
+- This is the OpenXR implementation from Meta.
+- It can only be used with Quest Link Cable/AirLink, it cannot be used with Virtual Desktop.
+- It is lightweight but rich in features.
+  - Certain features are blocked behind Developer mode, which can be inconvenient for users.
+
+## SteamVR OpenXR
+
+- This is the OpenXR implementation from Valve, which universally works with any headset compatible with SteamVR.
+- It can be used both with Quest Link Cable/AirLink and Virtual Desktop.
+- It is backed by a large ecosystem of applications and utilities, such as fpsVR or OVR Toolkit, many of which are not available outside of SteamVR.
+- It has a user-friendly home environment, settings interface and in-game dashboard.
+- It is heavyweight (due to all the features above), occupies a large amount of memory and incurs an additional performance overhead.
+- It does not support features such as eye tracking or face tracking.
+
+## VirtualDesktopXR (VDXR)
+
+- This is the (new) OpenXR implementation tailored specifically for Virtual Desktop.
+- It can only be used with Virtual Desktop (at this time).
+- It is lightweight but rich in features.
+  - None of the features are hidden from you if you are not a developer.
+- It is designed for gaming efficiency and aims at providing maximum performance.
+- It is open-source, which means the community can contribute to its development or learn from its implementation.
+
+---
+
+In a nutshell.
+
+| I want... | I should use... |
+| --- | --- |
+| Maximum performance in OpenXR games with Virtual Desktop | VirtualDesktopXR |
+| My user-friendly home environment and dashboard | SteamVR OpenXR |
+| My utilities such as fpsVR or OVR Toolkit | SteamVR OpenXR |
+| To use Quest Link Cable/AirLink | Oculus OpenXR or SteamVR OpenXR |
+
 # Compatibility
+
+## Headsets
+
+_VirtualDesktopXR_ works with all headsets supported by **the Wireless version of Virtual Desktop**.
+
+| Headset | Supported? |
+| --- | --- |
+| Meta Quest | Yes* |
+| Meta Quest 2 | Yes |
+| Meta Quest Pro | Yes |
+| Meta Quest 3 | Yes |
+| Pico Neo 3 | Yes |
+| Pico 4 | Yes |
+| HTC Vive Focus 3 | Yes* |
+| HTC Vive XR Elite | Yes* |
+
+(*) Not tested by the developer.
+
+## Applications
 
 See the [[Application Compatibility]] page.
 
@@ -23,13 +93,11 @@ See the [[Application Compatibility]] page.
 
 There are two versions of _VirtualDesktopXR_, with very important differences to understand:
 
-- The version bundled with _Virtual Desktop_. This version is installed as part of _Virtual Desktop_ since version 1.29.3. It is the preferred way to get and use _VirtualDesktopXR_. This version is fully integrated with _Virtual Desktop_ and can be activated through the Virtual Desktop settings. This version works exclusively with _Virtual Desktop_ and all the devices that it supports (Quest, Pico).
-
-  ![image](https://github.com/mbucchia/VirtualDesktop-OpenXR/assets/69611560/3d376222-665a-42ca-8bfe-40acf06dc1d8)
+- The version bundled with _Virtual Desktop_. This version is installed as part of _Virtual Desktop_ since version 1.29.3. It is the preferred way to get and use _VirtualDesktopXR_. This version is fully integrated with _Virtual Desktop_ and can be activated through the Virtual Desktop settings. This version works exclusively with _Virtual Desktop_ and all the devices that it supports (Quest, Pico...).
 
 - The Standalone version. This version may be installed separately from _Virtual Desktop_. It is not as integrated as the bundled version and is not recommended for beginners. The key feature of the Standalone version is that it can also be used with Oculus Link (without Virtual Desktop) as a replacement of the Oculus OpenXR runtime.
 
-Note that the Standalone version is currently not available and should be released by the end of November 2023.
+Note: the Standalone version is currently not available and should be released by the end of November 2023.
  
 ***
 
