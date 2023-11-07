@@ -104,21 +104,9 @@ Note: the Standalone version is currently not available and should be released b
 
 ## Download & installation
 
-_VirtualDesktopXR_ is currently available through the _Virtual Desktop_ BETA.
+_VirtualDesktopXR_ is currently available through the _Virtual Desktop Streamer_ package.
 
-### For Oculus users
-
-To install the beta version, navigate to the [store page of Virtual Desktop](https://www.meta.com/experiences/2017050365004772/) on the Meta website or phone app. Scroll down to the version number, click it and select the BETA channel.
-You will also need to manually install the [Beta Streamer](https://download.vrdesktop.net/files/beta/VirtualDesktop.Streamer.Setup.exe).
-
-  ![image](https://github.com/mbucchia/VirtualDesktop-OpenXR/assets/69611560/713df50a-ea74-4dd7-9465-e81efb2cb1ec)
-
-### For Pico users
-
-You can install this Beta by installing the APK from the [GitHub page](https://github.com/guygodin/VirtualDesktop/releases).
-You will also need to manually install the [Beta Streamer](https://download.vrdesktop.net/files/beta/VirtualDesktop.Streamer.Setup.exe).
-
-  ![image](https://github.com/mbucchia/VirtualDesktop-OpenXR/assets/69611560/811ae3e8-ccb7-41d7-831d-03cf68de383b)
+Head to the _[Virtual Desktop](https://www.vrdesktop.net/)_ website and look for the "Wireless version" of _Virtual Desktop_. Follow instructions to install it, be sure to have version 1.29.7 at least!
 
 <!--
 **PLEASE DO NOT HOTLINK TO THE DOWNLOAD LINK BELOW - INSTEAD LINK TO THIS PAGE THAT COMES WITH BOTH THE DOWNLOAD LINK AND ALL THE NECESSARY INSTRUCTIONS! THANK YOU.**
