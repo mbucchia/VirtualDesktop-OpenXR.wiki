@@ -48,7 +48,7 @@ It depends on a lot of things... Here are some pointers below.
 - It can only be used with Virtual Desktop (at this time).
 - **It is designed for gaming efficiency and aims at providing maximum performance**.
 - It is lightweight but rich in features (face and eye tracking)
-  - None of the features are hidden from you if you are not a developer.
+  - None of the features are hidden from you, even if you are not a developer.
 - It is open-source, which means the community can contribute to its development or learn from its implementation.
 
 ---
