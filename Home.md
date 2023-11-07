@@ -36,7 +36,7 @@ It depends on a lot of things... Here are some pointers below.
 ## SteamVR OpenXR
 
 - This is the OpenXR implementation from Valve, which universally works with any headset compatible with SteamVR.
-- It can be used both with Quest Link Cable/AirLink and Virtual Desktop.
+- It can be used with Quest Link Cable/AirLink, Pico Streaming Assistant and Virtual Desktop.
 - **It is backed by a large ecosystem of applications and utilities, such as fpsVR or OVR Toolkit, many of which are not available outside of SteamVR.**
 - **It has a user-friendly home environment, settings interface and in-game dashboard.**
 - It is heavyweight (due to all the features above), occupies a large amount of memory and incurs an additional performance overhead.
