@@ -20,7 +20,7 @@ OpenXR is the new standard for developing VR applications. It is the successor o
 
 ![image](https://github.com/mbucchia/VirtualDesktop-OpenXR/assets/69611560/7ba865e6-55d2-46cd-92e2-d59e4bdf3ee3)
 
-How to choose which implementation of OpenXR (or "OpenXR runtime") should I use?
+How to choose which implementation of OpenXR (or "OpenXR runtime") I should use?
 
 It depends on a lot of things... Here are some pointers below.
 
