@@ -16,7 +16,7 @@ DISCLAIMER: This software is distributed as-is, without any warranties or condit
 
 OpenXR is the new standard for developing VR applications. It is the successor of OpenVR (the standard set by SteamVR) and OVR (the vendor-specific interface defined by Meta/Oculus).
 
-**OpenXR is not software**, it is not something you "install" on your PC. It is not something you "choose to use" with you applications or games. The **developer of your application or game** chooses whether they will use OpenXR as a standard when developing their application. You, the **end user** then chooses which implementation of OpenXR you will use on your PC.
+**OpenXR is not software**, it is not something you "install" on your PC. It is not something you "choose to use" with your applications or games. The **developer of your application or game** chooses whether they will use OpenXR as a standard when developing their application. You, the **end user** then chooses which implementation of OpenXR you will use on your PC.
 
 ![image](https://github.com/mbucchia/VirtualDesktop-OpenXR/assets/69611560/7ba865e6-55d2-46cd-92e2-d59e4bdf3ee3)
 
@@ -30,15 +30,15 @@ It depends on a lot of things... Here are some pointers below.
 
 - This is the OpenXR implementation from Meta.
 - It can only be used with Quest Link Cable/AirLink, it cannot be used with Virtual Desktop.
-- It is lightweight but rich in features.
+- **It is lightweight but rich in features (hand, face, eye and body tracking)**
   - Certain features are blocked behind Developer mode, which can be inconvenient for users.
 
 ## SteamVR OpenXR
 
 - This is the OpenXR implementation from Valve, which universally works with any headset compatible with SteamVR.
 - It can be used both with Quest Link Cable/AirLink and Virtual Desktop.
-- It is backed by a large ecosystem of applications and utilities, such as fpsVR or OVR Toolkit, many of which are not available outside of SteamVR.
-- It has a user-friendly home environment, settings interface and in-game dashboard.
+- **It is backed by a large ecosystem of applications and utilities, such as fpsVR or OVR Toolkit, many of which are not available outside of SteamVR.**
+- **It has a user-friendly home environment, settings interface and in-game dashboard.**
 - It is heavyweight (due to all the features above), occupies a large amount of memory and incurs an additional performance overhead.
 - It does not support features such as eye tracking or face tracking.
 
@@ -46,9 +46,9 @@ It depends on a lot of things... Here are some pointers below.
 
 - This is the (new) OpenXR implementation tailored specifically for Virtual Desktop.
 - It can only be used with Virtual Desktop (at this time).
-- It is lightweight but rich in features.
+- **It is designed for gaming efficiency and aims at providing maximum performance**.
+- It is lightweight but rich in features (face and eye tracking)
   - None of the features are hidden from you if you are not a developer.
-- It is designed for gaming efficiency and aims at providing maximum performance.
 - It is open-source, which means the community can contribute to its development or learn from its implementation.
 
 ---
@@ -58,6 +58,7 @@ In a nutshell.
 | I want... | I should use... |
 | --- | --- |
 | Maximum performance in OpenXR games with Virtual Desktop | VirtualDesktopXR |
+| Face and eye tracking in supported applications with Virtual Desktop | VirtualDesktopXR |
 | My user-friendly home environment and dashboard | SteamVR OpenXR |
 | My utilities such as fpsVR or OVR Toolkit | SteamVR OpenXR |
 | To use Quest Link Cable/AirLink | Oculus OpenXR or SteamVR OpenXR |
