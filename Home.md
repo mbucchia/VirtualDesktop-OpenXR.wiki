@@ -108,6 +108,11 @@ _VirtualDesktopXR_ is currently available through the _Virtual Desktop Streamer_
 
 Head to the _[Virtual Desktop](https://www.vrdesktop.net/)_ website and look for the "Wireless version" of _Virtual Desktop_. Follow instructions to install it, be sure to have version 1.29.7 at least!
 
+Open the _Virtual Desktop Streamer_ application, and under settings, select _VirtualDesktopXR_ as the OpenXR runtime.
+
+  ![image](https://github.com/mbucchia/VirtualDesktop-OpenXR/assets/69611560/f98412de-dc7c-4d46-b642-3cef65fa9096)
+
+
 <!--
 **PLEASE DO NOT HOTLINK TO THE DOWNLOAD LINK BELOW - INSTEAD LINK TO THIS PAGE THAT COMES WITH BOTH THE DOWNLOAD LINK AND ALL THE NECESSARY INSTRUCTIONS! THANK YOU.**
 
