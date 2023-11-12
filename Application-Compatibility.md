@@ -23,7 +23,7 @@ Experiment and report your findings! See an app that's working and not in the li
 | GOLF+ | Yes | |
 | Green Hell VR | Yes | |
 | Grimlord | Yes | Must start with `-hmd=openxr` command-line parameters |
-| Hellsweeper | Broken | |
+| Hellsweeper | Yes | |
 | Hubris | Yes| |
 | iRacing | Yes | |
 | Light Brigade | Not tested | |
