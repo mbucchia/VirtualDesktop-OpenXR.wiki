@@ -28,7 +28,7 @@ Example: the set of electrical, hydraulics or pneumatics components controlled b
 
 ![image](https://github.com/mbucchia/VirtualDesktop-OpenXR/assets/69611560/4a208f01-a043-4639-9fce-a37b0fb00d45)
 
-# "Oculus mode" aka OVR
+## "Oculus mode" aka OVR
 
 This is the original API and runtime developed by Meta (then Oculus) for the Oculus Rift headsets. It was later updated for Oculus Quest.
 
@@ -45,7 +45,7 @@ In a nutshell:
 - No portability (only works for Oculus devices and Virtual Desktop)
 - Obsolete and doomed to slowly disappear
 
-# OpenVR aka "SteamVR mode"
+## OpenVR aka "SteamVR mode"
 
 The growing number of VR device brands created a problem of fragmentation, where each headset would expose its functionality through a new unique API (something different from OVR, but that would accomplish more or less the same thing).
 
@@ -63,7 +63,7 @@ In a nutshell:
 - High overhead due to SteamVR
 - In decline and not supporting modern features
 
-# OpenXR
+## OpenXR
 
 OpenXR is the newest API for AR and VR applications. It aims at solving some of the same problems as OpenVR did, however unlike OpenVR, the design of OpenXR is governed by the Khronos consortium (as opposed to a single entity like Valve). This means that many vendors such as Meta, Microsoft, Varjo and Valve are developing the OpenXR API.
 
@@ -80,3 +80,20 @@ In a nutshell:
 - Deliver modern capabilities such as hand tracking, eye tracking, mixed reality, and more
 - Provides access to the SteamVR ecosystem when using SteamVR as the runtime
 - Still in early stages of adoption
+
+# Virtual Desktop
+
+Virtual Desktop supports all 3 of the APIs previously described.
+
+1. Virtual Desktop can be used with legacy OVR applications
+2. Virtual Desktop can be used with OpenVR applications through SteamVR
+3. Virtual Desktop can be used with OpenXR applications through SteamVR
+4. Virtual Desktop can be used with OpenXR applications through VDXR
+
+The way Virtual Desktop achieves this is by providing a fast an efficient implementation of the OVR runtime.
+
+This obviously takes care of 1).
+
+It implicitly takes care of 2) and 3) because the SteamVR driver for Oculus (`driver_oculus`) relies on OVR and therefore Virtual Desktop can force this driver to use its own OVR runtime.
+
+With the addition of VDXR, a lightweight implementation of the OpenXR API on top of OVR, it is now possible to run OpenXR applications with Virtual Desktop without relying on the SteamVR platform.
