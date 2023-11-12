@@ -73,7 +73,7 @@ Each vendor now has the option to create their own OpenXR API extensions to driv
 
 The Oculus OpenXR runtime developed by Meta provides support for Oculus Rift and Quest Link without relying on SteamVR and while providing access to the full capabilities of Oculus devices, such as face tracking or body tracking.
 
-Valve still provides an OpenXR runtime for SteamVR, offering access to their entire ecosystem and guaranteeing support of many headsets through their driver mechanism.
+Valve still provides an OpenXR runtime for SteamVR, offering access to their entire ecosystem and guaranteeing support of many headsets through their driver mechanism. It is sometimes called "SteamXR", however this name is not widely accepted and shall be avoided.
 
 Some vendors do not provide their own OpenXR runtime and instead rely on SteamVR exclusively (for example Bigscreen Beyond).
 
@@ -89,12 +89,18 @@ In a nutshell:
 
 People will sometimes talk about "the Oculus runtime", which is a very ambiguous term.
 
-- "Oculus runtime" has for a very long time been referring to the Oculus VR (OVR) runtime.
+- "Oculus runtime" has for a very long time been referring to the [Oculus VR (OVR) runtime](#oculus-mode-aka-ovr).
 
-- "Oculus runtime" is today often (mis)used to refer to the Oculus OpenXR runtime.
+- "Oculus runtime" is today often (mis)used to refer to the [Oculus OpenXR runtime](#openxr).
 
 As explained in this document, there are many differences between the two runtimes, and they cannot be used interchangeably. **For clarity, people should prefer using "Oculus OpenXR runtime" when appropriate.**
 
+## A common mistake: Oculus OpenXR runtime and OculusXR
+
+People will sometimes talk about "OculusXR" when they mean "Oculus OpenXR runtime", which is incorrect.
+
+OculusXR is a term that designates the [Oculus XR Plugin for Unity/Unreal](https://docs.unity3d.com/Packages/com.unity.xr.oculus@4.1/manual/index.html). Because that plugin can either use OpenXR or OVR, **implying that "OculusXR" is OpenXR is misleading and shall be avoided.**
+ 
 # Virtual Desktop
 
 ## How does it work?
@@ -121,3 +127,9 @@ The Oculus OpenXR runtime, developed by Meta for Oculus Rift and Quest Link, is 
 Because of this implementation detail, it is not possible for Virtual Desktop to force the Oculus OpenXR runtime to use its own OVR runtime. Even if it did, due to the large amount of unpublished extensions in the newest OVR API, it would not be practical for Virtual Desktop to be compatible with the Oculus OpenXR runtime.
 
 Instead, VDXR was developed as an OpenXR implementation tailored for Virtual Desktop's OVR runtime.
+
+## Why can I not use certain features (eg: hand tracking)?
+
+The OVR API was designed before the rise of modern AR/VR features, such as hand tracking. Therefore, there is no provision for hand tracking in the OVR API, at least not in the publicly available definition of the OVR API. Because OVR is the building block of Virtual Desktop, it means that it is impossible for Virtual Desktop to provide hand tracking information through OVR.
+
+Similarly, the SteamVR driver for Oculus cannot expose hand tracking data to any application, since that driver uses OVR.
