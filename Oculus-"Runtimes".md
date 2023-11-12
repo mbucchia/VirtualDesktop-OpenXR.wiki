@@ -75,6 +75,8 @@ The Oculus OpenXR runtime developed by Meta provides support for Oculus Rift and
 
 Valve still provides an OpenXR runtime for SteamVR, offering access to their entire ecosystem and guaranteeing support of many headsets through their driver mechanism.
 
+Some vendors do not provide their own OpenXR runtime and instead rely on SteamVR exclusively (for example Bigscreen Beyond).
+
 OpenXR is the API recommended by many vendors for new developments and being continuously updated with modern features.
 
 In a nutshell:
@@ -82,6 +84,16 @@ In a nutshell:
 - Deliver modern capabilities such as hand tracking, eye tracking, mixed reality, and more
 - Provides access to the SteamVR ecosystem when using SteamVR as the runtime
 - Still in early stages of adoption
+
+## A common mistake: Oculus runtime and Oculus OpenXR runtime
+
+People will sometimes talk about "the Oculus runtime", which is a very ambiguous term.
+
+- "Oculus runtime" has for a very long time been referring to the Oculus VR (OVR) runtime.
+
+- "Oculus runtime" is today often (mis)used to refer to the Oculus OpenXR runtime.
+
+As explained in this documented, there are many differences between the two runtimes, and they cannot be used interchangeably. **For clarity, people should prefer using "Oculus OpenXR runtime" when appropriate.**
 
 # Virtual Desktop
 
