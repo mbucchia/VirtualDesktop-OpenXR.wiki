@@ -16,7 +16,7 @@ Example: the accelerator and brake pedals of your car can be considered an API. 
 
 # What is a runtime?
 
-A runtime is a component that provides a functionality during execution of a program ("at run(ning) time", when your program is "running"). Often, a runtime will expose a functionality to other applications, via an API (see above).
+A runtime is a component that provides a functionality during execution of a program ("at run time", when your program is "running"). Often, a runtime will expose a functionality to other applications, via an API (see above).
 
 There can be multiple runtimes implementing the same API, and the choice of which runtime to use for a specific API may or may not be left to you.
 
