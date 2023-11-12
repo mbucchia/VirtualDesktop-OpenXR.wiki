@@ -93,7 +93,7 @@ People will sometimes talk about "the Oculus runtime", which is a very ambiguous
 
 - "Oculus runtime" is today often (mis)used to refer to the Oculus OpenXR runtime.
 
-As explained in this documented, there are many differences between the two runtimes, and they cannot be used interchangeably. **For clarity, people should prefer using "Oculus OpenXR runtime" when appropriate.**
+As explained in this document, there are many differences between the two runtimes, and they cannot be used interchangeably. **For clarity, people should prefer using "Oculus OpenXR runtime" when appropriate.**
 
 # Virtual Desktop
 
