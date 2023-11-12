@@ -18,7 +18,7 @@ OpenXR is the new standard for developing VR applications. It is the successor o
 
 **OpenXR is not software**, it is not something you "install" on your PC. It is not something you "choose to use" with your applications or games. The **developer of your application or game** chooses whether they will use OpenXR as a standard when developing their application. You, the **end user** then chooses which implementation of OpenXR you will use on your PC.
 
-![image](https://github.com/mbucchia/VirtualDesktop-OpenXR/assets/69611560/7ba865e6-55d2-46cd-92e2-d59e4bdf3ee3)
+![image](https://github.com/mbucchia/VirtualDesktop-OpenXR/assets/69611560/0acfa927-9f08-4fe3-885e-6b774d78a569)
 
 How to choose which implementation of OpenXR (or "OpenXR runtime") I should use?
 
