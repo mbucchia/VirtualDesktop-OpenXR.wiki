@@ -2,7 +2,7 @@ This page provides additional information for those wanting to understand more a
 
 # What is an API?
 
-An Application Programming Interface (API) is a set of data structures and functions that provide a way for a developer to program the user of a functionality (here, access to a Virtual Reality device).
+An Application Programming Interface (API) is a set of data structures and functions that provide a way for a developer to program the use of a functionality (here, access to a Virtual Reality device).
 
 For example, an API may define how a programmer will retrieve the head tracking information from your VR headset, or how they will present a rendered image to the display panel in the headset.
 
