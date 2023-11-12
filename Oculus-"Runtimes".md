@@ -30,7 +30,7 @@ Example: the set of electrical, hydraulics or pneumatics components controlled b
 
 ## "Oculus mode" aka OVR
 
-This is the original API and runtime developed by Meta (then Oculus) for the Oculus Rift headsets. It was later updated for Oculus Quest.
+This is the original API and runtime developed by Meta (Oculus at that time) for the Oculus Rift headset. It was later updated for Oculus Quest.
 
 The API is tailored specifically for Oculus devices. It only includes functionality proper to the Oculus headsets. For example, it does not have provisions for the buttons of a Valve Index motion controller, so it would be impossible for a developer to program such device using OVR.
 
@@ -49,7 +49,7 @@ In a nutshell:
 
 The growing number of VR device brands created a problem of fragmentation, where each headset would expose its functionality through a new unique API (something different from OVR, but that would accomplish more or less the same thing).
 
-Valve introduced OpenVR as a cross-device API that would primarily work with their 1st party headsets (HTC Vive and the Index) but be extensible enough to support other vendors via a driver system in their SteamVR platform. As an API, OpenVR is device agnostic, for example it does not have the notion of a fixed set of buttons like OVR did for the motion controllers, but instead it exposes a generic system of action paths that can be customized for various configurations of buttons.
+Valve introduced OpenVR as a cross-device API that would primarily work with their 1st party headsets (HTC Vive and the Index) but be extensible enough to support other vendors via a driver system in their SteamVR platform. As an API, OpenVR is agnostic of the underlying device, for example it does not have the notion of a fixed set of buttons like OVR did for the motion controllers, but instead it exposes a generic system of action paths that can be customized for various configurations of buttons.
 
 There is only one runtime officially implementing OpenVR: SteamVR. This means that all applications using OpenVR to access VR functionality will use SteamVR. SteamVR is more than just a runtime, it is in fact a full platform providing an ecosystem of features such as a storefront, a home environment, a dashboard system and overlays. One of the foundations of the platform is a driver mechanism allowing vendors to make their devices usable with SteamVR. As a result, OpenVR applications will work on Valve's own devices, as well as any other VR headset (Oculus, Windows Mixed Reality, Varjo...).
 
@@ -69,7 +69,7 @@ OpenXR is the newest API for AR and VR applications. It aims at solving some of 
 
 While OpenVR was applicable to vendors other than Valve through the SteamVR drivers' mechanism, the core of the OpenVR API was developed uniquely by Valve and built into SteamVR. This made it very difficult for any vendor to add new features that were not applicable to Valve's 1st party devices.
 
-Each vendor now has the option to create their own OpenXR API extensions to drive innovations in the areas they care the most about. These vendors can then implement their OpenXR runtime with the features they desire. These vendor runtimes do not use SteamVR.
+Each vendor now has the option to create their own OpenXR API extensions to drive innovations in the areas they care the most about. These vendors can then implement their OpenXR runtime with the features they desire. These runtimes do not use SteamVR. Vendors are eventually encouraged to converge their API extensions into cross-vendor extensions to avoid fragmentation.
 
 The Oculus OpenXR runtime developed by Meta provides support for Oculus Rift and Quest Link without relying on SteamVR and while providing access to the full capabilities of Oculus devices, such as face tracking or body tracking.
 
