@@ -112,7 +112,7 @@ Virtual Desktop supports all 3 of the APIs previously described.
 3. Virtual Desktop can be used with OpenXR applications through SteamVR
 4. Virtual Desktop can be used with OpenXR applications through VDXR
 
-The way Virtual Desktop achieves this is by providing a fast an efficient implementation of the OVR runtime.
+The way Virtual Desktop achieves this is by providing a fast and efficient implementation of the OVR runtime.
 
 This obviously takes care of 1).
 
@@ -132,4 +132,4 @@ Instead, VDXR was developed as an OpenXR implementation tailored for Virtual Des
 
 The OVR API was designed before the rise of modern AR/VR features, such as hand tracking. Therefore, there is no provision for hand tracking in the OVR API, at least not in the publicly available definition of the OVR API. Because OVR is the building block of Virtual Desktop, it means that it is impossible for Virtual Desktop to provide hand tracking information through OVR.
 
-Similarly, the SteamVR driver for Oculus cannot expose hand tracking data to any application, since that driver uses OVR.
+Similarly, the SteamVR driver for Oculus cannot expose hand tracking data to any application, since that driver feeds off of OVR.
