@@ -39,6 +39,7 @@ Experiment and report your findings! See an app that's working and not in the li
 | PLAY'A VR Video Player | Yes | |
 | Praydog's UEVR injector | Yes | |
 | Praydog's REFramework mods | Yes | |
+| Redout | Yes | Must select Oculus mode |
 | RuinsMagus | Yes | |
 | Substance 3D Modeler | Yes | |
 | The 7th Guest | Yes | |
