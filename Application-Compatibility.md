@@ -27,8 +27,8 @@ Experiment and report your findings! See an app that's working and not in the li
 | Hubris | Yes| |
 | iRacing | Yes | |
 | Light Brigade | Not tested | |
-| Minecraft for Windows | Broken | Being investigated |
-| Microsoft Edge (WebXR) | Broken | Being investigated |
+| Minecraft for Windows | Broken | Fixed in next version (not released yet) |
+| Microsoft Edge (WebXR) | Broken | Fixed in next version (not released yet) |
 | Morrowind VR (OpenMW) | Yes | |
 | Onward | Yes | Must start with `-vrmode oculus` command-line parameters |
 | OpenBrush | Yes | |
