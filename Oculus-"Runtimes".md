@@ -26,7 +26,7 @@ Example: the set of electrical, hydraulics or pneumatics components controlled b
 
 # A picture of the ecosystem
 
-![image](https://github.com/mbucchia/VirtualDesktop-OpenXR/assets/69611560/4a208f01-a043-4639-9fce-a37b0fb00d45)
+![image](https://github.com/mbucchia/VirtualDesktop-OpenXR/assets/69611560/4a208f01-a043-4639-9fce-a37b0fb00d45) 
 
 ## "Oculus mode" aka OVR
 
