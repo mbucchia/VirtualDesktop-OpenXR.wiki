@@ -18,7 +18,7 @@ OpenXR is the new standard for developing VR applications. It is the successor o
 
 **OpenXR is not software**, it is not something you "install" on your PC. It is not something you "choose to use" with your applications or games. The **developer of your application or game** chooses whether they will use OpenXR as a standard when developing their application. You, the **end user** then chooses which implementation of OpenXR you will use on your PC.
 
-![image](https://github.com/mbucchia/VirtualDesktop-OpenXR/assets/69611560/0acfa927-9f08-4fe3-885e-6b774d78a569) 
+![image](https://github.com/mbucchia/VirtualDesktop-OpenXR/assets/69611560/187b647e-d6ba-459e-b35b-46c623521094) 
 
 How to choose which implementation of OpenXR (or "OpenXR runtime") I should use?
 
@@ -110,8 +110,7 @@ Head to the _[Virtual Desktop](https://www.vrdesktop.net/)_ website and look for
 
 Open the _Virtual Desktop Streamer_ application, and under settings, select _VirtualDesktopXR_ as the OpenXR runtime.
 
-  ![image](https://github.com/mbucchia/VirtualDesktop-OpenXR/assets/69611560/f98412de-dc7c-4d46-b642-3cef65fa9096)
-
+  ![image](https://github.com/mbucchia/VirtualDesktop-OpenXR/assets/69611560/ac5f8b27-a12c-40e3-ab3d-903d4d078bb4)
 
 <!--
 **PLEASE DO NOT HOTLINK TO THE DOWNLOAD LINK BELOW - INSTEAD LINK TO THIS PAGE THAT COMES WITH BOTH THE DOWNLOAD LINK AND ALL THE NECESSARY INSTRUCTIONS! THANK YOU.**
@@ -127,7 +126,7 @@ Run the installer and follow the instructions to complete the installation.
 
 If all went well, you can check if an application is using _VirtualDesktopXR_ by bringing up the _Virtual Desktop_ performance overlay and look for the 'Runtime'. If the value reads 'VDXR', then it means the application is using _VirtualDesktopXR_.
 
-  ![image](https://github.com/mbucchia/VirtualDesktop-OpenXR/assets/69611560/9373ff56-1f2d-4e8c-8c9e-06059664ccad)
+  ![image](https://github.com/mbucchia/VirtualDesktop-OpenXR/assets/69611560/6ee3ddb0-1d08-4726-accc-1b68668b9d42)
 
 <!--
 # Running games
@@ -153,7 +152,7 @@ In order to use _VirtualDesktopXR_ instead, you must:
 
 - Make sure _VirtualDesktopXR_ is selected as the OpenXR runtime in the _Virtual Desktop_ settings.
 
-  ![image](https://github.com/mbucchia/VirtualDesktop-OpenXR/assets/69611560/f98412de-dc7c-4d46-b642-3cef65fa9096)
+  ![image](https://github.com/mbucchia/VirtualDesktop-OpenXR/assets/69611560/ac5f8b27-a12c-40e3-ab3d-903d4d078bb4)
 
 - Make sure your application uses OpenXR! **Supporting OpenXR is a decision made by the developers of each application.** It is not something you can force an application to do if that application was not developed for OpenXR. There is no universal way to tell whether an application can use OpenXR, see the [[Application Compatibility]] page for more information.
 
