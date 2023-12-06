@@ -6,7 +6,7 @@ PRIVACY WARNING: The trace may contain some personal information such as your Wi
 
 2) Go to the _VirtualDesktopXR_ installation folder: you can copy this string into your File Explorer to be taken directly to the correct folder: `%ProgramFiles%\Virtual Desktop Streamer\OpenXR`.
 
-  ![image](https://user-images.githubusercontent.com/69611560/274516767-9c75a269-a974-4251-bee3-36167108b37a)
+  ![image](https://user-images.githubusercontent.com/69611560/274516767-9c75a269-a974-4251-bee3-36167108b37a.png)
 
 ---
 
