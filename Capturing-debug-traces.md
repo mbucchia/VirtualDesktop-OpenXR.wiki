@@ -6,19 +6,19 @@ PRIVACY WARNING: The trace may contain some personal information such as your Wi
 
 2) Go to the _VirtualDesktopXR_ installation folder: you can copy this string into your File Explorer to be taken directly to the correct folder: `%ProgramFiles%\Virtual Desktop Streamer\OpenXR`.
 
-  ![image](https://github.com/mbucchia/VirtualDesktop-OpenXR/assets/69611560/9c75a269-a974-4251-bee3-36167108b37a)
+  ![image](https://user-images.githubusercontent.com/69611560/274516767-9c75a269-a974-4251-bee3-36167108b37a)
 
 ---
 
 3) Right click on `Capture-ETL.bat` and select 'Run as Administrator'.
 
-  ![image](https://github.com/mbucchia/VirtualDesktop-OpenXR/assets/69611560/46ab5fce-a92b-439b-83b7-e6cfbfdbc3ce)
+  ![image](https://user-images.githubusercontent.com/69611560/274518283-46ab5fce-a92b-439b-83b7-e6cfbfdbc3ce.png)
 
 ---
 
 4) **Leave that command prompt window open**
 
-  ![image](https://github.com/mbucchia/VirtualDesktop-OpenXR/assets/69611560/eba75fbb-636e-4c22-b105-6732816f3987)
+  ![image](https://user-images.githubusercontent.com/69611560/274519136-eba75fbb-636e-4c22-b105-6732816f3987.png)
 
 ---
 
