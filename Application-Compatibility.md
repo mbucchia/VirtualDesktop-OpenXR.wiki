@@ -8,6 +8,7 @@ Experiment and report your findings! See an app that's working and not in the li
 | --- | --- | --- |
 | A Township Tale | Yes | Must select 'Oculus' mode in the launcher |
 | Amid Evil | Yes | Must start with `-hmd=openxr` command-line parameters |
+| Arizona Sunshine 2 | Yes | Must use Oculus store edition |
 | Autodesk VRED | Yes | |
 | Beat Saber | Yes | Must use new Beat Saber, the legacy/mod version does not support OpenXR |
 | BeamNG.drive | Yes | |
