@@ -16,6 +16,7 @@ Experiment and report your findings! See an app that's working and not in the li
 | Blender | Yes | |
 | Bonelab | Yes | Must use Steam store edition |
 | Brink Traveler | Yes | |
+| Cactus Cowboy: Desert Warfare | Yes | |
 | Contractors | Yes | Must start with `-hmd=openxr` command-line parameters |
 | Digital Combat Simulator | Yes | DCS has support for OpenXR when using the multi-threaded version<br>If using the single-threaded version, you must start with `--force_OpenXR` command-line parameters |
 | Everslaught | Not tested | |
@@ -27,7 +28,7 @@ Experiment and report your findings! See an app that's working and not in the li
 | Grimlord | Yes | Must start with `-hmd=openxr` command-line parameters |
 | Hellsweeper | Yes | |
 | Hubris | Yes| |
-| iRacing | Yes | |
+| iRacing | Yes | Must select OpenXR Display Mode |
 | Light Brigade | Not tested | |
 | Minecraft for Windows | Yes | |
 | Microsoft Edge (WebXR) | Yes | |
