@@ -79,7 +79,9 @@ Other OpenXR tools are supported as well. List of what is known to work or not w
 
 **ADVANCED USERS ONLY - MOST USERS DO NOT NEED TO USE THIS TRICK.**
 
-If an application uses the Oculus OpenXR Plugin for Unity/Unreal Engine, then that application may support either legacy "Oculus mode" (OVR) or OpenXR. It depends on what version of the plugin the game developer decided to ship with their game. If the application uses the "Oculus mode" flavor, you may be able to force it to use OpenXR (and VDXR) instead by replacing the `OVRPlugin.dll` file inside the game folder with the OpenXR flavor. You can find the DLL in question below:
+If an application uses the Oculus OpenXR Plugin for Unity/Unreal Engine, then that application may support either legacy "Oculus mode" (OVR) or OpenXR. It depends on what version of the plugin the game developer decided to ship with their game. If the application uses the "Oculus mode" flavor, you may be able to force it to use OpenXR (and VDXR) instead by replacing the `OVRPlugin.dll` file inside the game folder with the OpenXR flavor. If this file does not exist in the game folder, then it means the application does not use the Oculus OpenXR Plugin for Unity/Unreal Engine and therefore this hack is not possible.
+
+You can find the OpenXR flavor of the plugin DLL below:
 
 [OVRPlugin_OpenXR.zip](https://github.com/mbucchia/VirtualDesktop-OpenXR/files/13629086/OVRPlugin_OpenXR.zip)
 
