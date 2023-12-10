@@ -74,3 +74,13 @@ Other OpenXR tools are supported as well. List of what is known to work or not w
 | OpenXR-OBSMirror | Yes |
 | OpenComposite | Yes | Provided as-is without additional technical support |
 | OpenXR-MotionCompensation | Not tested | |
+
+# OVRPlugin swap trick
+
+**ADVANCED USERS ONLY - MOST USERS DO NOT NEED TO USE THIS TRICK.**
+
+If an application uses the Oculus OpenXR Plugin for Unity/Unreal Engine, then that application may support either legacy "Oculus mode" (OVR) or OpenXR. It depends on what version of the plugin the game developer decided to ship with their game. If the application uses the "Oculus mode" flavor, you may be able to force it to use OpenXR (and VDXR) instead by replacing the `OVRPlugin.dll` file inside the game folder with the OpenXR flavor. You can find the DLL in question below:
+
+[OVRPlugin_OpenXR.zip](https://github.com/mbucchia/VirtualDesktop-OpenXR/files/13629086/OVRPlugin_OpenXR.zip)
+
+Please note that doing this **does not guarantee success.** Replacing the DLL may cause new problems or incompatibilities with the game. You can at any time revert this change by doing a game repair or re-installing the game to restore the original DLL.
