@@ -98,7 +98,7 @@ There are two versions of _VirtualDesktopXR_, with very important differences to
 
 - The Standalone version. This version may be installed separately from _Virtual Desktop_. It is not as integrated as the bundled version and is not recommended for beginners. The key feature of the Standalone version is that it can also be used with Oculus Link (without Virtual Desktop) as a replacement of the Oculus OpenXR runtime.
 
-Note: the Standalone version is currently not available and should be released by the end of November 2023.
+Note: the Standalone version is currently not available and will be released in the future.
  
 ***
 
