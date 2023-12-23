@@ -47,6 +47,7 @@ Experiment and report your findings! See an app that's working and not in the li
 | RuinsMagus | Yes | |
 | Substance 3D Modeler | Yes | |
 | The 7th Guest | Yes | |
+| The Last Clockwinder | Yes | |
 | theBlu | Yes | |
 | Uberlaufer | Not tested | |
 | Universe Sandbox | Yes | |
