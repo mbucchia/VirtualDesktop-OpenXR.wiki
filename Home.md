@@ -88,23 +88,9 @@ See the [[Application Compatibility]] page.
 
 # Setup
 
-***
-
-**VERY IMPORTANT NOTE**
-
-There are two versions of _VirtualDesktopXR_, with very important differences to understand:
-
-- The version bundled with _Virtual Desktop_. This version is installed as part of _Virtual Desktop_ since version 1.29.3. It is the preferred way to get and use _VirtualDesktopXR_. This version is fully integrated with _Virtual Desktop_ and can be activated through the Virtual Desktop settings. This version works exclusively with _Virtual Desktop_ and all the devices that it supports (Quest, Pico...).
-
-- The Standalone version. This version may be installed separately from _Virtual Desktop_. It is not as integrated as the bundled version and is not recommended for beginners. The key feature of the Standalone version is that it can also be used with Oculus Link (without Virtual Desktop) as a replacement of the Oculus OpenXR runtime.
-
-Note: the Standalone version is currently not available and will be released in the future.
- 
-***
-
 ## Download & installation
 
-_VirtualDesktopXR_ is currently available through the _Virtual Desktop Streamer_ package.
+_VirtualDesktopXR_ is available through the _Virtual Desktop Streamer_ package.
 
 Head to the _[Virtual Desktop](https://www.vrdesktop.net/)_ website and look for the "Wireless version" of _Virtual Desktop_. Follow instructions to install it, be sure to have version 1.29.7 at least!
 
@@ -112,43 +98,13 @@ Open the _Virtual Desktop Streamer_ application, and under settings, select _Vir
 
   ![image](https://user-images.githubusercontent.com/69611560/287508417-ac5f8b27-a12c-40e3-ab3d-903d4d078bb4.png)
 
-<!--
-**PLEASE DO NOT HOTLINK TO THE DOWNLOAD LINK BELOW - INSTEAD LINK TO THIS PAGE THAT COMES WITH BOTH THE DOWNLOAD LINK AND ALL THE NECESSARY INSTRUCTIONS! THANK YOU.**
-
-**Quick download link:** [VirtualDesktop-OpenXR-1.0.0.msi](https://github.com/mbucchia/Quad-Views-Foveated/releases/download/1.0.0/VirtualDesktop-OpenXR-1.0.0.msi)
-
-Download the latest version from the [Releases page](https://github.com/mbucchia/VirtualDesktop-OpenXR/releases). Find the installer program under **Assets**, file `VirtualDesktop-OpenXR-<version>.msi`.
-
-Run the installer and follow the instructions to complete the installation.
--->
-
 ## Is it working?
 
 If all went well, you can check if an application is using _VirtualDesktopXR_ by bringing up the _Virtual Desktop_ performance overlay and look for the 'Runtime'. If the value reads 'VDXR', then it means the application is using _VirtualDesktopXR_.
 
   ![image](https://user-images.githubusercontent.com/69611560/287508435-6ee3ddb0-1d08-4726-accc-1b68668b9d42.png)
 
-<!--
-# Running games
-
-When using the "Launch SteamVR" button or running a game from the "Games" tab inside _Virtual Desktop_, **the SteamVR OpenXR runtime will be automatically selected.**
-
-In order to use _VirtualDesktopXR_ instead, you must:
-
-1) Make sure that _VirtualDesktopXR_ is set as your OpenXR runtime. Download the [XR Runtime Picker](https://github.com/rpavlik/xr-picker/releases) ([direct download link](https://github.com/rpavlik/xr-picker/releases/download/2.2.0/xr-picker-2.2.0-windows-build.zip)). Find the 'VirtualDesktop-OpenXR' runtime and click 'Make active'.
-
-  ![image](https://github.com/mbucchia/VirtualDesktop-OpenXR/assets/69611560/18798073-7aca-4148-9724-89f977a56c60)
-
-2) Run your game directly from the Windows Desktop, Start Menu, or File Explorer. You may create shortcuts to your games, but please note that certain games require additional parameters when being launched. See the [[Application Compatibility]] page for more information on each specific game.
--->
-
 # Troubleshooting
-
-<!--
-- Make sure that _VirtualDesktopXR_ is set as your OpenXR runtime. Download the [XR Runtime Picker](https://github.com/rpavlik/xr-picker/releases) ([direct download link](https://github.com/rpavlik/xr-picker/releases/download/2.2.0/xr-picker-2.2.0-windows-build.zip)). Find the 'VirtualDesktop-OpenXR' runtime and click 'Make active'.
-
-  ![image](https://github.com/mbucchia/VirtualDesktop-OpenXR/assets/69611560/18798073-7aca-4148-9724-89f977a56c60)
--->
 
 - Make sure _VirtualDesktopXR_ is selected as the OpenXR runtime in the _Virtual Desktop_ settings.
 
@@ -161,14 +117,6 @@ In order to use _VirtualDesktopXR_ instead, you must:
 **IF YOU DON'T INCLUDE YOUR LOG FILE AND A CLEAR EXPLANATION OF YOUR ISSUE, YOUR MESSAGE WILL BE IGNORED.**
 
 Log file can be found under the `%ProgramData%\Virtual Desktop` folder and is named `OpenXR.log`. You can copy this string into your File Explorer to be taken directly to the correct folder!
-
-<!--
-# Removal
-
-You can use 'Add or remove programs' (available from the Start Menu) and uninstall 'Virtual Desktop OpenXR' from there.
-
-  ![image](https://github.com/mbucchia/VirtualDesktop-OpenXR/assets/69611560/58fb6944-156f-4a19-9f3e-1228beb4d834)
--->
 
 # Donate
 
