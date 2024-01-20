@@ -19,6 +19,7 @@ Experiment and report your findings! See an app that's working and not in the li
 | Cactus Cowboy: Desert Warfare | Yes | |
 | Contractors | Yes | Must start with `-hmd=openxr` command-line parameters |
 | Digital Combat Simulator | Yes | DCS has support for OpenXR when using the multi-threaded version<br>If using the single-threaded version, you must start with `--force_OpenXR` command-line parameters |
+| Eleven Tennis Table | Broken | |
 | Everslaught | Not tested | |
 | Enscape 3D | Yes | |
 | Flight Simulator 2020 | Yes | |
@@ -27,7 +28,7 @@ Experiment and report your findings! See an app that's working and not in the li
 | Green Hell VR | Yes | |
 | Grimlord | Yes | Must start with `-hmd=openxr` command-line parameters |
 | Hellsweeper | Yes | |
-| Hubris | Yes| |
+| Hubris | Yes | |
 | iRacing | Yes | Must select OpenXR Display Mode |
 | Light Brigade | Not tested | |
 | Minecraft for Windows | Yes | |
