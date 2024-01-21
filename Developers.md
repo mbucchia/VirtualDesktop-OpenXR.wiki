@@ -19,8 +19,9 @@ The following features/extensions are supported:
 | Stage reference space | - | - |
 | Motion controllers | - | [3] |
 | Palm pose | `XR_EXT_palm_pose` | - |
+| Hand joints tracking | `XR_EXT_hand_tracking` | - |
 | Quest Pro eye tracking | `XR_EXT_eye_gaze_interaction` | - |
-| Quest Pro face tracking | `XR_FB_face_tracking`, `XR_FB_eye_tracking_social` | - |
+| Quest Pro face tracking | `XR_FB_face_tracking`, `XR_FB_face_tracking2`, `XR_FB_eye_tracking_social` | - |
 | Audio routing | `XR_OCULUS_audio_device_guid` | - |
 | Headless mode | `XR_MND_headless` | - |
 | 32-bit support | - | - |
