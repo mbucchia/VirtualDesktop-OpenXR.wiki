@@ -36,6 +36,7 @@ Experiment and report your findings! See an app that's working and not in the li
 | Morrowind VR (OpenMW) | Yes | |
 | Onward | Yes | Must start with `-vrmode oculus` command-line parameters |
 | OpenBrush | Yes | |
+| openRBRVR | Broken | |
 | ParaView | Yes | |
 | Pavlov VR | Yes |
 | Phasmophobia | Yes | Must start from Steam with 'Play' button |
@@ -56,8 +57,8 @@ Experiment and report your findings! See an app that's working and not in the li
 | War Thunder | Yes | |
 | Whirligig | Yes | |
 | X-Plane 12 | Yes | Must start with `--open_xr` command-line parameters |
-| Zenith: The Last City | Broken | Being investigated |
-| Zero Caliber | Broken | Being investigated |
+| Zenith: The Last City | Broken | |
+| Zero Caliber | Broken | |
 
 # Does it work with VRChat?
 
