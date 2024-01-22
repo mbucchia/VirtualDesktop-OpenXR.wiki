@@ -25,7 +25,7 @@ Experiment and report your findings! See an app that's working and not in the li
 | Flight Simulator 2020 | Yes | |
 | Ghosts of Tabor | Yes | Must use Oculus store edition |
 | GOLF+ | Yes | |
-| Gravity Sketch | Not tested | |
+| Gravity Sketch | Yes | |
 | Green Hell VR | Yes | |
 | Grimlord | Yes | Must start with `-hmd=openxr` command-line parameters |
 | Hellsweeper | Yes | |
@@ -33,7 +33,7 @@ Experiment and report your findings! See an app that's working and not in the li
 | iRacing | Yes | Must select OpenXR Display Mode |
 | Light Brigade | Not tested | |
 | Microsoft Edge (WebXR) | Yes | |
-| Mindesk | Not tested | |
+| Mindesk | Yes | |
 | Minecraft for Windows | Yes | |
 | Morrowind VR (OpenMW) | Yes | |
 | Onward | Yes | Must start with `-vrmode oculus` command-line parameters |
@@ -53,7 +53,7 @@ Experiment and report your findings! See an app that's working and not in the li
 | The 7th Guest | Yes | |
 | The Last Clockwinder | Yes | |
 | theBlu | Yes | |
-| Twinmotion | Not tested | |
+| Twinmotion | Yes | |
 | Uberlaufer | Not tested | |
 | Universe Sandbox | Yes | |
 | Vail | Yes | |
