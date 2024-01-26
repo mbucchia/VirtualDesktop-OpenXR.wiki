@@ -19,7 +19,7 @@ The following features/extensions are supported:
 | Stage reference space | - | - |
 | Motion controllers | - | [3] |
 | Palm pose | `XR_EXT_palm_pose` | - |
-| Hand joints tracking | `XR_EXT_hand_tracking` | - |
+| Hand joints tracking | `XR_EXT_hand_tracking`, `XR_FB_hand_tracking_aim` | - |
 | Quest Pro eye tracking | `XR_EXT_eye_gaze_interaction` | - |
 | Quest Pro face tracking | `XR_FB_face_tracking`, `XR_FB_face_tracking2`, `XR_FB_eye_tracking_social` | - |
 | Audio routing | `XR_OCULUS_audio_device_guid` | - |
@@ -28,6 +28,7 @@ The following features/extensions are supported:
 | Timestamp conversion | `XR_KHR_win32_convert_performance_counter_time` | - |
 | Advanced tracing | - | - |
 | Debugging with RenderDoc | - | - |
+| UWP App Container applications | `XR_EXT_win32_appcontainer_compatible` | - |
 
 [1] `XrCompositionLayerQuad::eyeVisibility` is ignored and assumed to be `XR_EYE_VISIBILITY_BOTH`.
 
