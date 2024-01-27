@@ -38,7 +38,7 @@ Experiment and report your findings! See an app that's working and not in the li
 | Morrowind VR (OpenMW) | Yes | |
 | Onward | Yes | Must start with `-vrmode oculus` command-line parameters |
 | OpenBrush | Yes | |
-| openRBRVR | Broken | |
+| openRBRVR (Richard Burns Rally) | Next version | |
 | ParaView | Yes | |
 | Pavlov VR | Yes |
 | Phasmophobia | Yes | Must start from Steam with 'Play' button |
