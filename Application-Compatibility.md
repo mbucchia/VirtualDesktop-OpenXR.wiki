@@ -25,12 +25,13 @@ Experiment and report your findings! See an app that's working and not in the li
 | Flight Simulator 2020 | Yes | |
 | Ghosts of Tabor | Yes | Must use Oculus store edition |
 | GOLF+ | Yes | |
-| Gravity Sketch | Yes | |
+| Gravity Sketch | Broken | Under investigation |
 | Green Hell VR | Yes | |
 | Grimlord | Yes | Must start with `-hmd=openxr` command-line parameters |
 | Hellsweeper | Yes | |
 | Hubris | Yes | |
 | iRacing | Yes | Must select OpenXR Display Mode |
+| Team Beef's JKXR | Broken | Under investigation |
 | Light Brigade | Not tested | |
 | Microsoft Edge (WebXR) | Yes | |
 | Mindesk | Yes | |
@@ -38,7 +39,7 @@ Experiment and report your findings! See an app that's working and not in the li
 | Morrowind VR (OpenMW) | Yes | |
 | Onward | Yes | Must start with `-vrmode oculus` command-line parameters |
 | OpenBrush | Yes | |
-| openRBRVR (Richard Burns Rally) | Next release | |
+| openRBRVR (Richard Burns Rally) | Yes | |
 | ParaView | Yes | |
 | Pavlov VR | Yes |
 | Phasmophobia | Yes | Must start from Steam with 'Play' button |
@@ -47,7 +48,7 @@ Experiment and report your findings! See an app that's working and not in the li
 | Praydog's UEVR injector | Yes | |
 | Praydog's REFramework mods | Yes | |
 | Redout | Yes | Must select Oculus mode |
-| Resist | Next release | Must select Oculus Mode or start with `-forceOculusVr` command-line parameters |
+| Resist | Yes | Must select Oculus Mode or start with `-forceOculusVr` command-line parameters |
 | RuinsMagus | Yes | |
 | Substance 3D Modeler | Yes | |
 | The 7th Guest | Yes | |
