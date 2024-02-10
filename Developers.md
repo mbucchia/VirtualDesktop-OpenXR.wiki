@@ -20,6 +20,8 @@ The following features/extensions are supported:
 | Motion controllers | - | [3] |
 | Palm pose | `XR_EXT_palm_pose` | - |
 | Hand joints tracking | `XR_EXT_hand_tracking`, `XR_FB_hand_tracking_aim` | - |
+| Body joints tracking | `XR_FB_body_tracking`, `XR_META_body_tracking_full_body` | - |
+| Vive Tracker emulation | `XR_HTCX_vive_tracker_interaction` | [4] |
 | Quest Pro eye tracking | `XR_EXT_eye_gaze_interaction` | - |
 | Quest Pro face tracking | `XR_FB_face_tracking`, `XR_FB_face_tracking2`, `XR_FB_eye_tracking_social` | - |
 | Audio routing | `XR_OCULUS_audio_device_guid` | - |
@@ -35,3 +37,5 @@ The following features/extensions are supported:
 [2] When using `XR_KHR_vulkan_enable`, care must be taken by the application to enable timeline semaphores (append a `VkPhysicalDeviceTimelineSemaphoreFeatures` struct to the call to `vkCreateDevice()`).
 
 [3] Oculus Touch controller is supported. Additional capabilities of the Oculus Touch Pro controller are not supported. Additional haptics capabilities such as buffered haptics are not supported.
+
+[4] Vive Trackers are emulated using body joints location.
