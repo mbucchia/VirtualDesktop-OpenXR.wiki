@@ -20,7 +20,7 @@ The following features/extensions are supported:
 | Motion controllers | - | [3] |
 | Palm pose | `XR_EXT_palm_pose` | - |
 | Hand joints tracking | `XR_EXT_hand_tracking`, `XR_FB_hand_tracking_aim` | - |
-| Body joints tracking | `XR_FB_body_tracking`, `XR_META_body_tracking_full_body` | - |
+| Body joints tracking | `XR_FB_body_tracking`, `XR_META_body_tracking_full_body`, `XR_META_body_tracking_fidelity` | - |
 | Vive Tracker emulation | `XR_HTCX_vive_tracker_interaction` | [4] |
 | Quest Pro eye tracking | `XR_EXT_eye_gaze_interaction` | - |
 | Quest Pro face tracking | `XR_FB_face_tracking`, `XR_FB_face_tracking2`, `XR_FB_eye_tracking_social` | - |
