@@ -40,6 +40,7 @@ Experiment and report your findings! See an app that's working and not in the li
 | Onward | Yes | Must start with `-vrmode oculus` command-line parameters |
 | OpenBrush | Yes | |
 | openRBRVR (Richard Burns Rally) | Yes | |
+| Paradiddle | Yes | Must start with `-hmd=openxr` command-line parameters |
 | ParaView | Yes | |
 | Pavlov VR | Yes |
 | Phasmophobia | Yes | Must start from Steam with 'Play' button |
