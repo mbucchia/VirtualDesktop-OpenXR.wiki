@@ -16,9 +16,11 @@ Experiment and report your findings! See an app that's working and not in the li
 | Blender | Yes | |
 | Bonelab | Yes | Must use Steam store edition |
 | Brink Traveler | Yes | |
+| Broken Edge | Yes | |
 | Cactus Cowboy: Desert Warfare | Yes | |
 | Chillout VR | Yes | Must start with `--force-openxr` command-line parameters |
 | Contractors | Yes | Must start with `-hmd=openxr` command-line parameters |
+| Dead Hook | Yes | |
 | Digital Combat Simulator | Yes | DCS has support for OpenXR when using the multi-threaded version<br>If using the single-threaded version, you must start with `--force_OpenXR` command-line parameters |
 | Eleven Tennis Table | Broken | |
 | Everslaught | Not tested | |
@@ -60,6 +62,7 @@ Experiment and report your findings! See an app that's working and not in the li
 | Uberlaufer | Not tested | |
 | Universe Sandbox | Yes | |
 | Vail | Yes | |
+| Vampire: The Masquerade - Justice | Yes | Must start with `-hmd=openxr` command-line parameters |
 | War Thunder | Yes | |
 | Whirligig | Yes | |
 | X-Plane 12 | Yes | Must start with `--open_xr` command-line parameters |
