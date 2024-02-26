@@ -53,6 +53,7 @@ Experiment and report your findings! See an app that's working and not in the li
 | Praydog's REFramework mods | Yes | |
 | Redout | Yes | Must select Oculus mode |
 | Resist | Yes | Must select Oculus Mode or start with `-forceOculusVr` command-line parameters |
+| Roblox | Yes | |
 | RuinsMagus | Yes | |
 | Substance 3D Modeler | Yes | |
 | The 7th Guest | Yes | |
