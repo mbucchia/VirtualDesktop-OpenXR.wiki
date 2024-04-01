@@ -22,7 +22,7 @@ Experiment and report your findings! See an app that's working and not in the li
 | Contractors | Yes | Must start with `-hmd=openxr` command-line parameters |
 | Dead Hook | Yes | |
 | Digital Combat Simulator | Yes | DCS has support for OpenXR when using the multi-threaded version<br>If using the single-threaded version, you must start with `--force_OpenXR` command-line parameters |
-| Eleven Tennis Table | Broken | |
+| Eleven Tennis Table | Broken | Under investigation |
 | Everslaught | Not tested | |
 | Enscape 3D | Yes | |
 | Flight Simulator 2020 | Yes | |
@@ -61,14 +61,15 @@ Experiment and report your findings! See an app that's working and not in the li
 | theBlu | Yes | |
 | Twinmotion | Yes | |
 | Uberlaufer | Not tested | |
+| Underdogs | Broken | Under investigation |
 | Universe Sandbox | Yes | |
 | Vail | Yes | |
 | Vampire: The Masquerade - Justice | Yes | Must start with `-hmd=openxr` command-line parameters |
 | War Thunder | Yes | |
-| Walkabout Mini Golf VR | Broken | |
+| Walkabout Mini Golf VR | Broken | Under investigation |
 | Whirligig | Yes | |
 | X-Plane 12 | Yes | Must start with `--open_xr` command-line parameters |
-| Zenith: The Last City | Broken | |
+| Zenith: The Last City | Broken | Under investigation |
 | Zero Caliber | Broken | |
 
 # Does it work with VRChat?
@@ -85,9 +86,9 @@ Other OpenXR tools are supported as well. List of what is known to work or not w
 | Quad-Views-Foveated | Yes | This includes eye tracking features on Quest Pro |
 | OpenKneeboard | Yes | |
 | XRNeckSafer | Yes | |
+| OpenXR-MotionCompensation | Yes | |
 | OpenXR-OBSMirror | Yes |
 | OpenComposite | Yes | Provided as-is without additional technical support |
-| OpenXR-MotionCompensation | Not tested | |
 
 # OVRPlugin swap trick
 
