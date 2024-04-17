@@ -28,7 +28,7 @@ Experiment and report your findings! See an app that's working and not in the li
 | Flight Simulator 2020 | Yes | |
 | Ghosts of Tabor | Yes | Must use Oculus store edition |
 | GOLF+ | Yes | |
-| Gravity Sketch | Broken | Under investigation |
+| Gravity Sketch | Next version | |
 | Green Hell VR | Yes | |
 | Grimlord | Yes | Must start with `-hmd=openxr` command-line parameters |
 | Hellsweeper | Yes | |
@@ -53,7 +53,7 @@ Experiment and report your findings! See an app that's working and not in the li
 | Praydog's REFramework mods | Yes | |
 | Redout | Yes | Must select Oculus mode |
 | Resist | Yes | Must select Oculus Mode or start with `-forceOculusVr` command-line parameters |
-| Roblox | Broken | Blocked by anti-cheat - Please complain to Roblox!! |
+| Roblox | Next version | |
 | RuinsMagus | Yes | |
 | Substance 3D Modeler | Yes | |
 | The 7th Guest | Yes | |
@@ -61,7 +61,7 @@ Experiment and report your findings! See an app that's working and not in the li
 | theBlu | Yes | |
 | Twinmotion | Yes | |
 | Uberlaufer | Not tested | |
-| Underdogs | Broken | Under investigation |
+| Underdogs | Next version | Must start with `forceOculus` command-line parameters |
 | Universe Sandbox | Yes | |
 | Vail | Yes | |
 | Vampire: The Masquerade - Justice | Yes | Must start with `-hmd=openxr` command-line parameters |
@@ -69,7 +69,7 @@ Experiment and report your findings! See an app that's working and not in the li
 | Walkabout Mini Golf VR | Broken | Under investigation |
 | Whirligig | Yes | |
 | X-Plane 12 | Yes | Must start with `--open_xr` command-line parameters |
-| Zenith: The Last City | Broken | Under investigation |
+| Zenith: The Last City | Next version | |
 | Zero Caliber | Broken | |
 
 # Does it work with VRChat?
