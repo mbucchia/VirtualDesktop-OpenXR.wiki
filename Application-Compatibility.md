@@ -66,7 +66,7 @@ Experiment and report your findings! See an app that's working and not in the li
 | Vail | Yes | |
 | Vampire: The Masquerade - Justice | Yes | Must start with `-hmd=openxr` command-line parameters |
 | War Thunder | Yes | |
-| Walkabout Mini Golf VR | Broken | Under investigation |
+| Walkabout Mini Golf VR | Next version | |
 | Whirligig | Yes | |
 | X-Plane 12 | Yes | Must start with `--open_xr` command-line parameters |
 | Zenith: The Last City | Next version | |
