@@ -15,6 +15,7 @@ Experiment and report your findings! See an app that's working and not in the li
 | BeamNG.drive | Yes | |
 | Blender | Yes | |
 | Bonelab | Yes | Must use Steam store edition |
+| Breachers | Next version | |
 | Brink Traveler | Yes | |
 | Broken Edge | Yes | |
 | Cactus Cowboy: Desert Warfare | Yes | |
