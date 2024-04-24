@@ -71,7 +71,7 @@ Experiment and report your findings! See an app that's working and not in the li
 | Whirligig | Yes | |
 | X-Plane 12 | Yes | Must start with `--open_xr` command-line parameters |
 | Zenith: The Last City | Next version | |
-| Zero Caliber | Broken | |
+| Zero Caliber | Next version | |
 
 # Does it work with VRChat?
 
