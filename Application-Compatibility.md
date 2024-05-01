@@ -28,7 +28,7 @@ Experiment and report your findings! See an app that's working and not in the li
 | Everslaught | Not tested | |
 | Enscape 3D | Yes | |
 | Flight Simulator 2020 | Yes | |
-| Ghosts of Tabor | Yes | Must use Oculus store edition |
+| Ghosts of Tabor | Broken | Blocked by anti-cheat. Please complain to the game studio!! |
 | GOLF+ | Yes | |
 | Gravity Sketch | Next version | |
 | Green Hell VR | Yes | |
