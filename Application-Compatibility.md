@@ -53,6 +53,7 @@ Experiment and report your findings! See an app that's working and not in the li
 | PLAY'A VR Video Player | Yes | |
 | Praydog's UEVR injector | Yes | |
 | Praydog's REFramework mods | Yes | |
+| Red Matter | Next version | |
 | Redout | Yes | Must select Oculus mode |
 | Resist | Yes | Must select Oculus Mode or start with `-forceOculusVr` command-line parameters |
 | Roblox | Next version | |
