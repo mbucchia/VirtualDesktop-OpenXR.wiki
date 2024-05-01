@@ -20,7 +20,8 @@ Experiment and report your findings! See an app that's working and not in the li
 | Broken Edge | Yes | |
 | Cactus Cowboy: Desert Warfare | Yes | |
 | Chillout VR | Yes | Must start with `--force-openxr` command-line parameters |
-| Contractors | Yes | Must start with `-hmd=openxr` command-line parameters |
+| Contractors VR | Yes | Must start with `-hmd=openxr` command-line parameters |
+| Contractors Showdown | Next version | |
 | Dead Hook | Yes | |
 | Digital Combat Simulator | Yes | DCS has support for OpenXR when using the multi-threaded version<br>If using the single-threaded version, you must start with `--force_OpenXR` command-line parameters |
 | Eleven Tennis Table | Broken | Under investigation |
@@ -69,6 +70,7 @@ Experiment and report your findings! See an app that's working and not in the li
 | War Thunder | Yes | |
 | Walkabout Mini Golf VR | Next version | |
 | Whirligig | Yes | |
+| WRC | Next version | |
 | X-Plane 12 | Yes | Must start with `--open_xr` command-line parameters |
 | Zenith: The Last City | Next version | |
 | Zero Caliber | Next version | |
