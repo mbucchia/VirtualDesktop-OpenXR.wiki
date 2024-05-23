@@ -7,6 +7,7 @@ Experiment and report your findings! See an app that's working and not in the li
 | Application | Supported? | Notes |
 | --- | --- | --- |
 | A Township Tale | Yes | Must select 'Oculus' mode in the launcher |
+| American Truck Simulator 2 | Yes | Must use "oculus 1.5.0" beta branch and must start with `-openxr` command-line paramerers |
 | Amid Evil | Yes | Must start with `-hmd=openxr` command-line parameters |
 | Ancient Dungeons | Yes | Must start with `-nosteamxr` command-line parameters |
 | Arizona Sunshine 2 | Yes | Must use Oculus store edition |
@@ -27,6 +28,7 @@ Experiment and report your findings! See an app that's working and not in the li
 | Eleven Tennis Table | Broken | Under investigation |
 | Everslaught | Not tested | |
 | Enscape 3D | Yes | |
+| Euro Truck Simulator 2 | Yes | Must use "oculus 1.5.0" beta branch and must start with `-openxr` command-line paramerers |
 | Flight Simulator 2020 | Yes | |
 | Ghosts of Tabor | Broken | Blocked by anti-cheat. Please complain to the game studio!! |
 | GOLF+ | Yes | |
