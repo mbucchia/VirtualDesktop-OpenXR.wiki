@@ -15,24 +15,24 @@ Experiment and report your findings! See an app that's working and not in the li
 | Beat Saber | Yes | Must use new Beat Saber, the legacy/mod version does not support OpenXR |
 | BeamNG.drive | Yes | |
 | Blender | Yes | |
-| Bonelab | Yes | Must use Steam store edition |
-| Breachers | Next version | |
+| Bonelab | Broken | Game developer broke it - please go complain to them! |
+| Breachers | Yes | |
 | Brink Traveler | Yes | |
 | Broken Edge | Yes | |
 | Cactus Cowboy: Desert Warfare | Yes | |
 | Chillout VR | Yes | Must start with `--force-openxr` command-line parameters |
 | Contractors VR | Yes | Must start with `-hmd=openxr` command-line parameters |
-| Contractors Showdown | Next version | |
+| Contractors Showdown | Yes | |
 | Dead Hook | Yes | |
 | Digital Combat Simulator | Yes | DCS has support for OpenXR when using the multi-threaded version<br>If using the single-threaded version, you must start with `--force_OpenXR` command-line parameters |
-| Eleven Tennis Table | Broken | Under investigation |
+| Eleven Tennis Table | Broken | Game developer uses bad Oculus VR Plugin - please go complain to them! |
 | Everslaught | Not tested | |
 | Enscape 3D | Yes | |
 | Euro Truck Simulator 2 | Yes | Must use "oculus 1.5.0" beta branch and must start with `-openxr` command-line paramerers |
 | Flight Simulator 2020 | Yes | |
-| Ghosts of Tabor | Broken | Blocked by anti-cheat. Please complain to the game studio!! |
+| Ghosts of Tabor | Yes | |
 | GOLF+ | Yes | |
-| Gravity Sketch | Next version | |
+| Gravity Sketch | Yes | |
 | Green Hell VR | Yes | |
 | Grimlord | Yes | Must start with `-hmd=openxr` command-line parameters |
 | Hellsweeper | Yes | |
@@ -55,10 +55,10 @@ Experiment and report your findings! See an app that's working and not in the li
 | PLAY'A VR Video Player | Yes | |
 | Praydog's UEVR injector | Yes | |
 | Praydog's REFramework mods | Yes | |
-| Red Matter | Next version | |
+| Red Matter | Yes | |
 | Redout | Yes | Must select Oculus mode |
 | Resist | Yes | Must select Oculus Mode or start with `-forceOculusVr` command-line parameters |
-| Roblox | Next version | |
+| Roblox | Yes | |
 | RuinsMagus | Yes | |
 | Substance 3D Modeler | Yes | |
 | The 7th Guest | Yes | |
@@ -66,17 +66,17 @@ Experiment and report your findings! See an app that's working and not in the li
 | theBlu | Yes | |
 | Twinmotion | Yes | |
 | Uberlaufer | Not tested | |
-| Underdogs | Next version | Must start with `forceOculus` command-line parameters |
+| Underdogs | Yes | Must start with `forceOculus` command-line parameters |
 | Universe Sandbox | Yes | |
 | Vail | Yes | |
 | Vampire: The Masquerade - Justice | Yes | Must start with `-hmd=openxr` command-line parameters |
 | War Thunder | Yes | |
-| Walkabout Mini Golf VR | Next version | |
+| Walkabout Mini Golf VR | Yes | |
 | Whirligig | Yes | |
-| WRC | Next version | |
+| WRC | Yes | |
 | X-Plane 12 | Yes | Must start with `--open_xr` command-line parameters |
-| Zenith: The Last City | Next version | |
-| Zero Caliber | Next version | |
+| Zenith: The Last City | Yes | |
+| Zero Caliber | Yes | Must start with `-hmd=openxr` command-line parameters |
 
 # Does it work with VRChat?
 
