@@ -82,20 +82,6 @@ Experiment and report your findings! See an app that's working and not in the li
 
 Let's get this one out of the way: **VRCHAT DOES NOT USE OPENXR** and therefore **VRCHAT IS NOT COMPATIBLE**.
 
-# OpenXR Tools
-
-Other OpenXR tools are supported as well. List of what is known to work or not work so far:
-
-| Application | Supported? | Notes |
-| --- | --- | --- |
-| OpenXR Toolkit | Yes | This includes eye tracking features on Quest Pro |
-| Quad-Views-Foveated | Yes | This includes eye tracking features on Quest Pro |
-| OpenKneeboard | Yes | |
-| XRNeckSafer | Yes | |
-| OpenXR-MotionCompensation | Yes | |
-| OpenXR-OBSMirror | Yes |
-| OpenComposite | Yes | Provided as-is without additional technical support |
-
 # OVRPlugin swap trick
 
 **ADVANCED USERS ONLY - MOST USERS DO NOT NEED TO USE THIS TRICK.**
