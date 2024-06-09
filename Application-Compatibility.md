@@ -15,7 +15,7 @@ Experiment and report your findings! See an app that's working and not in the li
 | Beat Saber | Yes | Must use new Beat Saber, the legacy/mod version does not support OpenXR |
 | BeamNG.drive | Yes | |
 | Blender | Yes | |
-| Bonelab | Broken | Game developer broke it - please go complain to them! |
+| Bonelab | No | Game developer doesn't want to fix their bugs and support Virtual Desktop |
 | Breachers | Yes | |
 | Brink Traveler | Yes | |
 | Broken Edge | Yes | |
@@ -25,11 +25,12 @@ Experiment and report your findings! See an app that's working and not in the li
 | Contractors Showdown | Yes | |
 | Dead Hook | Yes | |
 | Digital Combat Simulator | Yes | DCS has support for OpenXR when using the multi-threaded version<br>If using the single-threaded version, you must start with `--force_OpenXR` command-line parameters |
-| Eleven Tennis Table | Broken | Game developer uses bad Oculus VR Plugin - please go complain to them! |
+| Eleven Tennis Table | No | Game developer uses bad Oculus VR Plugin - please go complain to them! |
 | Everslaught | Not tested | |
 | Enscape 3D | Yes | |
 | Euro Truck Simulator 2 | Yes | Must use "oculus 1.5.0" beta branch and must start with `-openxr` command-line paramerers |
 | Flight Simulator 2020 | Yes | |
+| Ghosts of Tabor | No | Game developer doesn't want to fix their bugs and support Virtual Desktop |
 | GOLF+ | Yes | |
 | Gravity Sketch | Yes | |
 | Green Hell VR | Yes | |
