@@ -58,6 +58,7 @@ Experiment and report your findings! See an app that's working and not in the li
 | Red Matter | Yes | |
 | Redout | Yes | Must select Oculus mode |
 | Resist | Yes | Must select Oculus Mode or start with `-forceOculusVr` command-line parameters |
+| Riven | Yes | |
 | Roblox | Yes | |
 | RuinsMagus | Yes | |
 | Substance 3D Modeler | Yes | |
