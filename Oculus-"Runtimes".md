@@ -93,7 +93,7 @@ People will sometimes talk about "the Oculus runtime", which is a very ambiguous
 
 - "Oculus runtime" is today often (mis)used to refer to the [Oculus OpenXR runtime](#openxr).
 
-As explained in this document, there are many differences between the two runtimes, and they cannot be used interchangeably. **For clarity, people should prefer using "Oculus OpenXR runtime" when appropriate.**
+As explained in this document, there are many differences between the two runtimes, and they cannot be used interchangeably. **For clarity, people should prefer using "Oculus OVR runtime" and "Oculus OpenXR runtime" when appropriate.**
 
 ## A common mistake: Oculus OpenXR runtime and OculusXR
 
@@ -122,14 +122,20 @@ With the addition of VDXR, a lightweight implementation of the OpenXR API on top
 
 ## Why can I not use the Oculus OpenXR runtime?
 
-The Oculus OpenXR runtime, developed by Meta for Oculus Rift and Quest Link, is an OpenXR runtime tailored specifically for Meta's needed. While this runtime internally relies on the OVR API (via a set of unpublished extensions privately used by Meta), it does not allow usage of any OVR runtime other than the one from Meta. In technical terms, the Oculus OpenXR runtime is "statically linked" to Meta's OVR runtime.
+The Oculus OpenXR runtime, developed by Meta for Oculus Rift and Quest Link, is an OpenXR runtime tailored specifically for Meta's needs. While this runtime internally relies on the OVR API (via a set of unpublished extensions privately used by Meta), it does not allow usage of any OVR runtime other than the one from Meta. In technical terms, the Oculus OpenXR runtime is "statically linked" to Meta's OVR runtime.
 
 Because of this implementation detail, it is not possible for Virtual Desktop to force the Oculus OpenXR runtime to use its own OVR runtime. Even if it did, due to the large amount of unpublished extensions in the newest OVR API, it would not be practical for Virtual Desktop to be compatible with the Oculus OpenXR runtime.
 
 Instead, VDXR was developed as an OpenXR implementation tailored for Virtual Desktop's OVR runtime.
 
-## Why can I not use certain features (eg: hand tracking)?
+## Why can I not always use certain features (eg: hand tracking)?
 
 The OVR API was designed before the rise of modern AR/VR features, such as hand tracking. Therefore, there is no provision for hand tracking in the OVR API, at least not in the publicly available definition of the OVR API. Because OVR is the building block of Virtual Desktop, it means that it is impossible for Virtual Desktop to provide hand tracking information through OVR.
 
-Similarly, the SteamVR driver for Oculus cannot expose hand tracking data to any application, since that driver feeds off of OVR.
+In 2024, Virtual Desktop introduced several new data channels adjacent to OVR in order to transmit data for advanced features such as hand tracking, body tracking, face tracking and eye tracking. With them, it is possible to offer these features in certain applications and under certain conditions. But it is not universally done. Some examples of Virtual Desktop use cases for these features:
+- Hand tracking via SteamVR skeletal input API or Index Controller emulation 
+- Hand tracking and eye tracking via VDXR cross-vendor API
+- Body tracking via Vive tracker emulation in both SteamVR and VDXR
+- Face tracking via 3rd party add-ons such as VRCFT for VRChat
+- Face tracking via VDXR vendor-specific API
+For all of the usage above, **applications must participate**, meaning that the game developers must write support explicitly for these features.
