@@ -138,4 +138,5 @@ In 2024, Virtual Desktop introduced several new data channels adjacent to OVR in
 - Body tracking via Vive tracker emulation in both SteamVR and VDXR
 - Face tracking via 3rd party add-ons such as VRCFT for VRChat
 - Face tracking via VDXR vendor-specific API
+
 For all of the usage above, **applications must participate**, meaning that the game developers must write support explicitly for these features.
