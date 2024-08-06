@@ -15,7 +15,7 @@ Experiment and report your findings! See an app that's working and not in the li
 | Beat Saber | Yes | Must use new Beat Saber, the legacy/mod version does not support OpenXR |
 | BeamNG.drive | Yes | |
 | Blender | Yes | |
-| Bonelab | Yes | |
+| Bonelab | No | Game developer broke support and won't fix. Issue in the game. |
 | Breachers | Yes | |
 | Brink Traveler | Yes | |
 | Broken Edge | Yes | |
