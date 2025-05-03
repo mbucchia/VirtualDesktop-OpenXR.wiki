@@ -30,6 +30,7 @@ Experiment and report your findings! See an app that's working and not in the li
 | Enscape 3D | Yes | |
 | Euro Truck Simulator 2 | Yes | Must use "oculus 1.5.0" beta branch and must start with `-openxr` command-line paramerers |
 | Flight Simulator 2020 | Yes | |
+| Flight Simulator 2024 | Yes | |
 | Gesture VR | Yes | |
 | GOLF+ | Yes | |
 | Gravity Sketch | Yes | |
