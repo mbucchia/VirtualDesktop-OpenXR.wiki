@@ -39,6 +39,7 @@ Experiment and report your findings! See an app that's working and not in the li
 | Hellsweeper | Yes | |
 | Hubris | Yes | |
 | iRacing | Yes | Must select OpenXR Display Mode |
+| Iron Rebellion | Yes | |
 | Team Beef's JKXR | Yes| |
 | Light Brigade | Not tested | |
 | Microsoft Edge (WebXR) | Yes | |
@@ -62,6 +63,7 @@ Experiment and report your findings! See an app that's working and not in the li
 | Riven | Yes | |
 | Roblox | Yes | |
 | RuinsMagus | Yes | |
+| Spin Rhythm XD | Yes | |
 | Substance 3D Modeler | Yes | |
 | The 7th Guest | Yes | |
 | The Last Clockwinder | Yes | |
