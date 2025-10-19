@@ -47,12 +47,32 @@ Note that we also recommend to still "handle" the `xrLocateViews()` and `xrLocat
 ```cpp
 ...xrLocateViews()...
   if (viewLocateInfo->displayTime <= 0) {
-    // Workaround: the OculusXR plugin is passing a time of 0 during early init and will refuse to submit frames
-    // if we error out.
-    if (!m_isOculusXrPlugin) {
-      return XR_ERROR_TIME_INVALID;
-    }
+      // Workaround: the OculusXR plugin is passing a time of 0 during early init and will refuse to submit frames
+      // if we error out.
+      if (!m_isOculusXrPlugin) {
+          return XR_ERROR_TIME_INVALID;
+      }
   }
 ```
 
 We also recommend to clamp "how far in the past" an `XrTime` value can be. The OpenXR specification [does not specify the behavior](https://registry.khronos.org/OpenXR/specs/1.0/html/xrspec.html#prediction-time-limits) for obviously incorrect timestamps. We recommend to clamp to a reasonable value, to avoid "over-predicted poses" when passing timestamps largely in the past or largely in the future.
+
+## Do not allow cubemap swapchains unless your runtime supports `XR_KHR_composition_layer_cube`
+
+The OVRPlugin does not check properly for the [`XR_KHR_composition_layer_cube`](https://registry.khronos.org/OpenXR/specs/1.1/man/html/XR_KHR_composition_layer_cube.html), and if OVRPlugin manages to create cubemap swapchains using `xrCreateSwapchain()` with a [`faceCount`](https://registry.khronos.org/OpenXR/specs/1.1/man/html/XrSwapchainCreateInfo.html) of 6, then OVRPlugin will automatically assumes that it can submit a cubemap layer to `xrEndFrame()`. This will ultimately result in an `XR_ERROR_LAYER_INVALID` error.
+
+If your runtime does not support `XR_KHR_composition_layer_cube`, make sure to return `XR_ERROR_SWAPCHAIN_FORMAT_UNSUPPORTED` when `xrCreateSwapchain()` is called with `faceCount=6`.
+
+# Advertise and implement `XR_KHR_vulkan_enable`
+
+Even when OVRPlugin will use Direct3D, the plugin will request Vulkan support for no reason and not actually use Vulkan. Failure to create an `XrInstance` with Vulkan or failure to complete the `xrGetVulkanInstanceExtensionsKHR()` and `xrGetVulkanDeviceExtensionsKHR()` calls successfully will cause OVRPlugin to terminate initialization.
+
+It is not acceptable to advertise the extension and only implement these two functions, otherwise applications legitimately attempting to use Vulkan will break and not have an opportunity to fallback to another graphics backend.
+
+# Incorrect controller poses or hands are facing upward/downward
+
+Unfortunately there is no good solution to these issue at the time. This issue can be "resolved" in two manners:
+
+- For the hands facing upward and downward, the known workaround is for the runtime to un-advertise `XR_EXT_hand_tracking` or set `supportsHandTracking` to false when the application uses [xrGetSystemProperties()](https://registry.khronos.org/OpenXR/specs/1.1/man/html/XrSystemHandTrackingPropertiesEXT.html).
+
+- For the incorrect offset - typically 10cm off the actual controller pose - the known workaround involves correcting the offset per-game, an example of it is shown for Contractors VR [here](https://github.com/mbucchia/VirtualDesktop-OpenXR/blob/36421c9ccb923d17318777049720b94108527412/virtualdesktop-openxr/instance.cpp#L291).
