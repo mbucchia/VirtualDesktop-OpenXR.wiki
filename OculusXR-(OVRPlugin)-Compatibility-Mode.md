@@ -63,13 +63,13 @@ The OVRPlugin does not check properly for the [`XR_KHR_composition_layer_cube`](
 
 If your runtime does not support `XR_KHR_composition_layer_cube`, make sure to return `XR_ERROR_SWAPCHAIN_FORMAT_UNSUPPORTED` when `xrCreateSwapchain()` is called with `faceCount=6`.
 
-# Advertise and implement `XR_KHR_vulkan_enable`
+## Advertise and implement `XR_KHR_vulkan_enable`
 
 Even when OVRPlugin will use Direct3D, the plugin will request Vulkan support for no reason and not actually use Vulkan. Failure to create an `XrInstance` with Vulkan or failure to complete the `xrGetVulkanInstanceExtensionsKHR()` and `xrGetVulkanDeviceExtensionsKHR()` calls successfully will cause OVRPlugin to terminate initialization.
 
 It is not acceptable to advertise the extension and only implement these two functions, otherwise applications legitimately attempting to use Vulkan will break and not have an opportunity to fallback to another graphics backend.
 
-# Incorrect controller poses or hands are facing upward/downward
+## Incorrect controller poses or hands are facing upward/downward
 
 Unfortunately there is no good solution to these issue at the time. This issue can be "resolved" in two manners:
 
