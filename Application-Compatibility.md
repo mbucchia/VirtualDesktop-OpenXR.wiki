@@ -15,7 +15,7 @@ Experiment and report your findings! See an app that's working and not in the li
 | Beat Saber | Yes | Must use new Beat Saber, the legacy/mod version does not support OpenXR |
 | BeamNG.drive | Yes | |
 | Blender | Yes | |
-| Bonelab | No | Game developer broke support and won't fix. Issue in the game. |
+| Bonelab | Yes | |
 | Breachers | Yes | |
 | Brink Traveler | Yes | |
 | Broken Edge | Yes | |
@@ -25,7 +25,7 @@ Experiment and report your findings! See an app that's working and not in the li
 | Contractors Showdown | Yes | |
 | Dead Hook | Yes | |
 | Digital Combat Simulator | Yes | DCS has support for OpenXR when using the multi-threaded version<br>If using the single-threaded version, you must start with `--force_OpenXR` command-line parameters |
-| Eleven Tennis Table | No | Game developer uses bad Oculus VR Plugin - please go complain to them! |
+| Eleven Tennis Table | Yes | |
 | Everslaught | Not tested | |
 | Enscape 3D | Yes | |
 | Euro Truck Simulator 2 | Yes | Must use "oculus 1.5.0" beta branch and must start with `-openxr` command-line paramerers |
@@ -57,12 +57,14 @@ Experiment and report your findings! See an app that's working and not in the li
 | PLAY'A VR Video Player | Yes | |
 | Praydog's UEVR injector | Yes | |
 | Praydog's REFramework mods | Yes | |
+| Reach | Yes | |
 | Red Matter | Yes | |
 | Redout | Yes | Must select Oculus mode |
 | Resist | Yes | Must select Oculus Mode or start with `-forceOculusVr` command-line parameters |
 | Riven | Yes | |
 | Roblox | Yes | |
 | RuinsMagus | Yes | |
+| Rumble | Yes | |
 | Spin Rhythm XD | Yes | |
 | Substance 3D Modeler | Yes | |
 | The 7th Guest | Yes | |
