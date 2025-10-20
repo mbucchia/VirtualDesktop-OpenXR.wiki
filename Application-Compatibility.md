@@ -14,6 +14,8 @@ Experiment and report your findings! See an app that's working and not in the li
 | Autodesk VRED | Yes | |
 | Beat Saber | Yes | Must use new Beat Saber, the legacy/mod version does not support OpenXR |
 | BeamNG.drive | Yes | |
+| Behemoth | Yes | |
+| Blade & Sorcery | Yes | |
 | Blender | Yes | |
 | Bonelab | Yes | |
 | Breachers | Yes | |
@@ -40,6 +42,8 @@ Experiment and report your findings! See an app that's working and not in the li
 | Hubris | Yes | |
 | iRacing | Yes | Must select OpenXR Display Mode |
 | Iron Rebellion | Yes | |
+| Into the Radius | Yes | |
+| Into the Radius 2 | Yes | |
 | Team Beef's JKXR | Yes| |
 | Light Brigade | Not tested | |
 | Microsoft Edge (WebXR) | Yes | |
