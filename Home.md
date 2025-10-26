@@ -79,7 +79,7 @@ _VirtualDesktopXR_ works with all headsets supported by **the Wireless version o
 | Pico 4 | Yes |
 | HTC Vive Focus 3 | Yes |
 | HTC Vive XR Elite | Yes |
-| Play For Dream | Yes |
+| Play For Dream MR | Yes |
 | Samsung Galaxy XR | Yes |
 
 ## Applications
