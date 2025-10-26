@@ -40,7 +40,7 @@ It depends on a lot of things... Here are some pointers below.
 - **It is backed by a large ecosystem of applications and utilities, such as fpsVR or OVR Toolkit, many of which are not available outside of SteamVR.**
 - **It has a user-friendly home environment, settings interface and in-game dashboard.**
 - It is heavyweight (due to all the features above), occupies a large amount of memory and incurs an additional performance overhead.
-- It does not support features such as eye tracking or face tracking.
+- It does not support features such as face tracking.
 
 ## VirtualDesktopXR (VDXR)
 
