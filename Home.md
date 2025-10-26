@@ -71,16 +71,16 @@ _VirtualDesktopXR_ works with all headsets supported by **the Wireless version o
 
 | Headset | Supported? |
 | --- | --- |
-| Meta Quest | Yes* |
+| Meta Quest | Yes |
 | Meta Quest 2 | Yes |
 | Meta Quest Pro | Yes |
 | Meta Quest 3 | Yes |
 | Pico Neo 3 | Yes |
 | Pico 4 | Yes |
-| HTC Vive Focus 3 | Yes* |
-| HTC Vive XR Elite | Yes* |
-
-(*) Not tested by the developer.
+| HTC Vive Focus 3 | Yes |
+| HTC Vive XR Elite | Yes |
+| Play For Dream | Yes |
+| Samsung Galaxy XR | Yes |
 
 ## Applications
 
