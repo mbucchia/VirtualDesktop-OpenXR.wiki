@@ -27,7 +27,7 @@ The following features/extensions are supported:
 | Audio routing | `XR_OCULUS_audio_device_guid` | - |
 | Headless mode | `XR_MND_headless` | - |
 | 32-bit support | - | - |
-| Timestamp conversion | `XR_KHR_win32_convert_performance_counter_time` | - |
+| Timestamp conversion | `XR_KHR_win32_convert_performance_counter_time`, `XR_KHR_convert_timespec_time` | - |
 | Advanced tracing | - | - |
 | Debugging with RenderDoc | - | - |
 | UWP App Container applications | `XR_EXT_win32_appcontainer_compatible` | - |
