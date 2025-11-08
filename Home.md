@@ -120,7 +120,7 @@ Log file can be found under the `%ProgramData%\Virtual Desktop` folder and is na
 
 # Donate
 
-Donations are welcome and totally optional. Please use [my GitHub sponsorship page](https://github.com/sponsors/mbucchia) to make one-time or recurring donations!
+Donations are welcome and totally optional. You may use [GitHub sponsorship](https://github.com/sponsors/mbucchia) or [Ko-fi](https://ko-fi.com/mbucchia#) to make a donation.
 
 Thank you!
 
