@@ -41,9 +41,10 @@ Experiment and report your findings! See an app that's working and not in the li
 | Hellsweeper | Yes | |
 | Hubris | Yes | |
 | iRacing | Yes | Must select OpenXR Display Mode |
-| Iron Rebellion | Yes | |
 | Into the Radius | Yes | |
 | Into the Radius 2 | Yes | |
+| Irreversible | Yes | |
+| Iron Rebellion | Yes | |
 | Team Beef's JKXR | Yes| |
 | Light Brigade | Not tested | |
 | Microsoft Edge (WebXR) | Yes | |
