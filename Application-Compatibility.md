@@ -47,10 +47,12 @@ Experiment and report your findings! See an app that's working and not in the li
 | Iron Rebellion | Yes | |
 | Team Beef's JKXR | Yes| |
 | Light Brigade | Not tested | |
+| Metro Awakening | Yes | |
 | Microsoft Edge (WebXR) | Yes | |
 | Mindesk | Yes | |
 | Minecraft for Windows | Yes | |
 | Morrowind VR (OpenMW) | Yes | |
+| Myst | Yes | |
 | Onward | Yes | Must start with `-vrmode oculus` command-line parameters |
 | OpenBrush | Yes | |
 | openRBRVR (Richard Burns Rally) | Broken | Under investigation |
