@@ -23,6 +23,7 @@ Experiment and report your findings! See an app that's working and not in the li
 | Broken Edge | Yes | |
 | Cactus Cowboy: Desert Warfare | Yes | |
 | Chillout VR | Yes | Must start with `--force-openxr` command-line parameters |
+| Contractors VR | Yes | Must start with `-hmd=openxr` command-line parameters |
 | Contractors Showdown | Yes | |
 | Dead Hook | Yes | |
 | Digital Combat Simulator | Yes | DCS has support for OpenXR when using the multi-threaded version<br>If using the single-threaded version, you must start with `--force_OpenXR` command-line parameters |
