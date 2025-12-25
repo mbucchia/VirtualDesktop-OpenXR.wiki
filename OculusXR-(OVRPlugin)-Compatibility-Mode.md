@@ -73,6 +73,12 @@ Even when OVRPlugin will use Direct3D, the plugin will request Vulkan support fo
 
 It is not acceptable to advertise the extension and only implement these two functions, otherwise applications legitimately attempting to use Vulkan will break and not have an opportunity to fallback to another graphics backend.
 
+## Disable pose refinement within a frame
+
+When used with Unity, OVRPlugin assumes that `xrLocateViews()` with the same `displayTime` returns the same value across calls, which violates OpenXR spec 1.0 per 10.2. View and Projection State: "Repeatedly calling xrLocateViews with the same time may not necessarily return the same result. Instead the prediction gets increasingly accurate as the function is called closer to the given time for which a prediction is made.". This will cause unwanted reprojection stutters.
+
+You can find [here](https://github.com/mbucchia/VirtualDesktop-OpenXR/commit/d0e142d4205031cb8ded91232e0209ced6b37279) how our implementation caches the first pose returned for a given `displayTime` and returned the cached value instead of improving the prediction over calls.
+
 ## Incorrect controller poses or hands are facing upward/downward
 
 Unfortunately there is no good solution to these issue at the time. This issue can be "resolved" in two manners:
