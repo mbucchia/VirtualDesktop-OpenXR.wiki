@@ -1,6 +1,6 @@
 # Welcome to the VirtualDesktopXR (VDXR) wiki!
 
-_VirtualDesktopXR_ (VDXR) is an open source implementation of the OpenXR standard for _[Virtual Desktop](https://www.vrdesktop.net/)_ on Windows. It allows you to run OpenXR applications without SteamVR.
+_VirtualDesktopXR_ (VDXR) is an open source implementation of the OpenXR 1.0 and 1.1 standards for _[Virtual Desktop](https://www.vrdesktop.net/)_ on Windows. It allows you to run OpenXR applications through Virtual Desktop without SteamVR.
 
 DISCLAIMER: This software is distributed as-is, without any warranties or conditions of any kind. Use at your own risks.
 
@@ -92,7 +92,7 @@ See the [[Application Compatibility]] page.
 
 _VirtualDesktopXR_ is available through the _Virtual Desktop Streamer_ package.
 
-Head to the _[Virtual Desktop](https://www.vrdesktop.net/)_ website and look for the "Wireless version" of _Virtual Desktop_. Follow instructions to install it, be sure to have version 1.29.7 at least!
+Head to the _[Virtual Desktop](https://www.vrdesktop.net/)_ website and look for the "Wireless version" of _Virtual Desktop_. Follow instructions to install it!
 
 Open the _Virtual Desktop Streamer_ application, and under settings, select _VirtualDesktopXR_ as the OpenXR runtime.
 
