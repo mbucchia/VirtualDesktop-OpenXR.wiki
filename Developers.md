@@ -1,7 +1,7 @@
 VirtualDesktopXR can be used to develop OpenXR applications without going through SteamVR.
 
 **VirtualDesktopXR is not an officially conformant runtime.** It cannot be called "conformant" nor use the OpenXR trademark and logo.
-It does pass the majority of Khronos OpenXR [Conformance Test Suite](https://github.com/KhronosGroup/OpenXR-CTS). While the developer of VirtualDesktopXR wishes to claim official conformance, the Khronos group requires an adopter fee of $30,000 for the conformance submission, which is not affordable for the development team.
+VDXR implements all features in the core OpenXR 1.0 and 1.1 specification and passes the majority of Khronos OpenXR [Conformance Test Suite](https://github.com/KhronosGroup/OpenXR-CTS). While the developer of VirtualDesktopXR wishes to claim official conformance, the Khronos group requires an adopter fee of several thousand dollars for the conformance submission, which is not affordable for the development team.
 
 The following features/extensions are supported:
 
@@ -18,7 +18,7 @@ The following features/extensions are supported:
 | Hidden area mesh | `XR_KHR_visibility_mask` | - |
 | Stage reference space | - | - |
 | Motion controllers | - | [2] |
-| Palm pose | `XR_EXT_palm_pose` | - |
+| Palm pose | `XR_EXT_palm_pose` / OpenXR 1.1 | - |
 | Hand joints tracking | `XR_EXT_hand_tracking`, `XR_EXT_hand_tracking_data_source`, `XR_FB_hand_tracking_aim` | [3] |
 | Body joints tracking | `XR_FB_body_tracking`, `XR_META_body_tracking_full_body`, `XR_META_body_tracking_fidelity` | [3] |
 | Vive Tracker emulation | `XR_HTCX_vive_tracker_interaction` | [4] |
