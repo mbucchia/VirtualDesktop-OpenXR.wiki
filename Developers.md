@@ -1,7 +1,7 @@
 VirtualDesktopXR can be used to develop OpenXR applications without going through SteamVR.
 
 **VirtualDesktopXR is not an officially conformant runtime.** It cannot be called "conformant" nor use the OpenXR trademark and logo.
-VDXR implements all features in the core OpenXR 1.0 and 1.1 specification and passes the majority of Khronos OpenXR [Conformance Test Suite](https://github.com/KhronosGroup/OpenXR-CTS). While the developer of VirtualDesktopXR wishes to claim official conformance, the Khronos group requires an adopter fee of several thousand dollars for the conformance submission, which is not affordable for the development team.
+VDXR implements all features in the core OpenXR 1.0 and 1.1 specifications and passes the majority of Khronos OpenXR [Conformance Test Suite](https://github.com/KhronosGroup/OpenXR-CTS). While the developer of VirtualDesktopXR wishes to claim official conformance, the Khronos group requires an adopter fee of several thousand dollars for the conformance submission, which is not affordable for the development team.
 
 The following features/extensions are supported:
 
