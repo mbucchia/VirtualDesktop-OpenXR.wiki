@@ -14,3 +14,6 @@ Use the python script for GUI to enable/tune params. You can get [Python 3.x fro
 - Will pass down depth buffer if the app provides it
 - No motion vectors - that would probably cost another 5-10 FPS - seems stable enough without them so far
 - Does fixed foveation
+
+<img width="532" height="357" alt="image" src="https://github.com/user-attachments/assets/cb70bd06-8f98-4f85-9da6-da79067dfde4" />
+
