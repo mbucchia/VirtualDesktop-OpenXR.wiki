@@ -27,7 +27,7 @@ Use the python script for GUI to enable/tune params. You can get [Python 3.x fro
 
 If you're not really tech savyy and didn't follow the Python bit above, here's a quick way to make it work. Right click on the `vdxr_registry_gui.py` file, then _Create Shortcut_. Then right click on the created shortcut file, then _Properties_. In the _Target_ text box, add `python ` (with a space at the end!) at the very beginning (leave the rest unchanged!) then click _OK_.
 
-<img width="303" height="298" alt="image" src="https://github.com/user-attachments/assets/c3511687-23cd-413d-8057-7df454859420" />
+<img width="301" height="401" alt="image" src="https://github.com/user-attachments/assets/39fcbfb2-e62d-469e-b3ca-479e39c8628a" />
 
 You can now double-click the shortcut to open the UI. You will need to approve the elevation/administrator prompt.
 
