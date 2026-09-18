@@ -11,7 +11,7 @@ What it does:
 - Does fixed foveation
 
 > [!NOTE]
-> If your VR game already supports DLSS Super Resolution (DLSS-SR), then you are better of using of the other mods that hook that to inject DLSS Neural Rendering. This is because games using DLSS-SR provide more information to these mods, while the VDXR-level implementation is a "last resort" using minimal data from the application.
+> If your VR game already supports DLSS Super Resolution (DLSS-SR), then you are better off using of the other mods that hook that to inject DLSS Neural Rendering. This is because games using DLSS-SR provide more information to these mods, while the VDXR-level implementation is a "last resort" using minimal data from the application.
 
 # Installing
 
