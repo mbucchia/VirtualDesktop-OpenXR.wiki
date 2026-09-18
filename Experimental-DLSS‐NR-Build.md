@@ -45,3 +45,5 @@ The two most common causes are:
   <img width="571" height="309" alt="image" src="https://github.com/user-attachments/assets/bec2c66a-bb34-40fd-8f80-ba6f4bb8f539" />
 
 - Your GPU does not support DLSS-NR or your system is not configured to use DLSS-NR. You'll have to Google how to fix that (common causes are old Nvidia driver, HAGS Off...)
+
+Feeling adventurous? Look at the logs in `%LocalAppData%\VirtualDesktop-OpenXR`.
