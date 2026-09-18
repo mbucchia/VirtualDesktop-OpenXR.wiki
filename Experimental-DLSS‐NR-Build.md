@@ -36,7 +36,9 @@ You can now double-click the shortcut to open the UI. You will need to approve t
 
 <img width="532" height="357" alt="image" src="https://github.com/user-attachments/assets/cb70bd06-8f98-4f85-9da6-da79067dfde4" />
 
-# Tick _Enable DLSS-NR_ does nothing
+# Troubleshooting
+
+> Ticking _Enable DLSS-NR_ does nothing...
 
 The two most common causes are:
 
