@@ -6,8 +6,6 @@ Unfortunately, OVRPlugin takes intentional precautions to exclude non-Meta platf
 - This includes blocking applications from running with Virtual Desktop, SteamLink or ALVR, even on a Meta Quest headset.
 - This includes blocking applications from running on non-Meta headsets such as Pimax, Pico, Varjo, Vive, etc.
 
-There is a more worded description of the damage to the ecosystem [here](https://mbucchia.github.io/OpenXR-Toolkit/ovrplugin.html).
-
 **We highly recommend that application developers NOT USE OVRPLUGIN (AKA "OCULUS XR" PLUGIN) FOR ANY CONTENT THAT YOU DEVELOP.**
 
 # Virtual Desktop's commitment
