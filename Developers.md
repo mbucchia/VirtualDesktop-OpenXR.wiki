@@ -34,7 +34,7 @@ The following features/extensions are supported:
 
 [1] When using `XR_KHR_vulkan_enable`, care must be taken by the application to enable timeline semaphores (append a `VkPhysicalDeviceTimelineSemaphoreFeatures` struct to the call to `vkCreateDevice()`).
 
-[2] Oculus Touch controller is supported. Additional capabilities of the Oculus Touch Pro controller are not supported. Additional haptics capabilities such as buffered haptics are not supported.
+[2] Oculus Touch and Steam Frame controllers are supported (requires `XR_VALVE_frame_controller_interaction`). Additional capabilities of the Oculus Touch Pro controller are not supported. Additional haptics capabilities such as buffered haptics are not supported.
 
 [3] Body, hand, eye and face tracking are only available on certain headsets.
 
